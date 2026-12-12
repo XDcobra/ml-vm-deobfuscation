@@ -1,0 +1,792 @@
+{
+  "flatten": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.9940828402366864,
+      "recall": 0.9882352941176471,
+      "f1": 0.9911504424778761,
+      "graph_accuracy": 0.95,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.9937106918238994,
+      "recall": 0.9294117647058824,
+      "f1": 0.9604863221884499,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.9696969696969697,
+      "recall": 0.9411764705882353,
+      "f1": 0.955223880597015,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 1.0,
+      "recall": 0.9882352941176471,
+      "f1": 0.9940828402366864,
+      "graph_accuracy": 0.95,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.9876543209876543,
+      "recall": 0.9411764705882353,
+      "f1": 0.963855421686747,
+      "graph_accuracy": 0.8,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.967741935483871,
+      "recall": 0.8823529411764706,
+      "f1": 0.923076923076923,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "flatten+permute": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.9940828402366864,
+      "recall": 0.9882352941176471,
+      "f1": 0.9911504424778761,
+      "graph_accuracy": 0.95,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.9937106918238994,
+      "recall": 0.9294117647058824,
+      "f1": 0.9604863221884499,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.9696969696969697,
+      "recall": 0.9411764705882353,
+      "f1": 0.955223880597015,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 1.0,
+      "recall": 0.9882352941176471,
+      "f1": 0.9940828402366864,
+      "graph_accuracy": 0.95,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.9876543209876543,
+      "recall": 0.9411764705882353,
+      "f1": 0.963855421686747,
+      "graph_accuracy": 0.8,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.967741935483871,
+      "recall": 0.8823529411764706,
+      "f1": 0.923076923076923,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "flatten@chain": {
+    "frequency": {
+      "precision": 0.22905027932960895,
+      "recall": 0.2411764705882353,
+      "f1": 0.2349570200573066,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.9820359281437125,
+      "recall": 0.9647058823529412,
+      "f1": 0.973293768545994,
+      "graph_accuracy": 0.85,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.9107142857142857,
+      "recall": 0.9,
+      "f1": 0.9053254437869822,
+      "graph_accuracy": 0.45,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.9821428571428571,
+      "recall": 0.9705882352941176,
+      "f1": 0.9763313609467456,
+      "graph_accuracy": 0.85,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.9880952380952381,
+      "recall": 0.9764705882352941,
+      "f1": 0.9822485207100591,
+      "graph_accuracy": 0.9,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.9873417721518988,
+      "recall": 0.9176470588235294,
+      "f1": 0.9512195121951219,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "full": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.6646464646464646,
+      "recall": 0.508500772797527,
+      "f1": 0.5761821366024518,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.6813186813186813,
+      "recall": 0.5749613601236476,
+      "f1": 0.6236378876781224,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.663003663003663,
+      "recall": 0.5595054095826894,
+      "f1": 0.6068734283319364,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.613588110403397,
+      "recall": 0.446676970633694,
+      "f1": 0.516994633273703,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.6566604127579737,
+      "recall": 0.5409582689335394,
+      "f1": 0.5932203389830508,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 0.6760828625235404,
+      "recall": 0.5548686244204019,
+      "f1": 0.6095076400679118,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.6987060998151571,
+      "recall": 0.5842349304482226,
+      "f1": 0.6363636363636364,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.7001934235976789,
+      "recall": 0.5595054095826894,
+      "f1": 0.6219931271477663,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 0.6886792452830188,
+      "recall": 0.5641421947449768,
+      "f1": 0.6202209005947323,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "full@chain": {
+    "frequency": {
+      "precision": 0.01945945945945946,
+      "recall": 0.027820710973724884,
+      "f1": 0.022900763358778626,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.6691449814126395,
+      "recall": 0.5564142194744977,
+      "f1": 0.6075949367088608,
+      "graph_accuracy": 0.1,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.6597582037996546,
+      "recall": 0.5904173106646059,
+      "f1": 0.6231647634584012,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.693631669535284,
+      "recall": 0.6228748068006182,
+      "f1": 0.6563517915309447,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.6155234657039711,
+      "recall": 0.527047913446677,
+      "f1": 0.5678601165695255,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.712241653418124,
+      "recall": 0.6924265842349304,
+      "f1": 0.7021943573667712,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 0.6848381601362862,
+      "recall": 0.6213292117465224,
+      "f1": 0.6515397082658023,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.7463651050080775,
+      "recall": 0.714064914992272,
+      "f1": 0.7298578199052133,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.6913183279742765,
+      "recall": 0.6646058732612056,
+      "f1": 0.677698975571316,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 0.7245901639344262,
+      "recall": 0.6831530139103554,
+      "f1": 0.7032617342879872,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "full_extended": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.45742574257425744,
+      "recall": 0.34171597633136097,
+      "f1": 0.39119390347163424,
+      "graph_accuracy": 0.05,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.4689165186500888,
+      "recall": 0.3905325443786982,
+      "f1": 0.42615012106537536,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.48674242424242425,
+      "recall": 0.3801775147928994,
+      "f1": 0.4269102990033222,
+      "graph_accuracy": 0.1,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.41371158392434987,
+      "recall": 0.2588757396449704,
+      "f1": 0.3184713375796178,
+      "graph_accuracy": 0.05,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.45579567779960706,
+      "recall": 0.3431952662721893,
+      "f1": 0.3915611814345991,
+      "graph_accuracy": 0.05,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 0.4616858237547893,
+      "recall": 0.35650887573964496,
+      "f1": 0.4023372287145242,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.4764595103578154,
+      "recall": 0.3742603550295858,
+      "f1": 0.41922120961060483,
+      "graph_accuracy": 0.05,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.4662576687116564,
+      "recall": 0.33727810650887574,
+      "f1": 0.39141630901287555,
+      "graph_accuracy": 0.05,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 0.4925925925925926,
+      "recall": 0.39349112426035504,
+      "f1": 0.4375,
+      "graph_accuracy": 0.05,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "junk+flatten": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.9759036144578314,
+      "recall": 0.9529411764705882,
+      "f1": 0.9642857142857143,
+      "graph_accuracy": 0.8,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.9588235294117647,
+      "recall": 0.9588235294117647,
+      "f1": 0.9588235294117647,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.9559748427672956,
+      "recall": 0.8941176470588236,
+      "f1": 0.9240121580547113,
+      "graph_accuracy": 0.8,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.9575757575757575,
+      "recall": 0.9294117647058824,
+      "f1": 0.9432835820895523,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.9818181818181818,
+      "recall": 0.9529411764705882,
+      "f1": 0.9671641791044776,
+      "graph_accuracy": 0.85,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.9548387096774194,
+      "recall": 0.8705882352941177,
+      "f1": 0.9107692307692308,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.9194630872483222,
+      "recall": 0.8058823529411765,
+      "f1": 0.8589341692789969,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 0.9358974358974359,
+      "recall": 0.8588235294117647,
+      "f1": 0.8957055214723926,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "junk+flatten+encode": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.8766233766233766,
+      "recall": 0.7941176470588235,
+      "f1": 0.8333333333333333,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.8963414634146342,
+      "recall": 0.8647058823529412,
+      "f1": 0.8802395209580838,
+      "graph_accuracy": 0.45,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.8823529411764706,
+      "recall": 0.7941176470588235,
+      "f1": 0.8359133126934986,
+      "graph_accuracy": 0.35,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.8616352201257862,
+      "recall": 0.8058823529411765,
+      "f1": 0.8328267477203647,
+      "graph_accuracy": 0.55,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.8895705521472392,
+      "recall": 0.8529411764705882,
+      "f1": 0.8708708708708709,
+      "graph_accuracy": 0.5,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 0.8780487804878049,
+      "recall": 0.8470588235294118,
+      "f1": 0.8622754491017964,
+      "graph_accuracy": 0.45,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.9251700680272109,
+      "recall": 0.8,
+      "f1": 0.858044164037855,
+      "graph_accuracy": 0.6,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.9477124183006536,
+      "recall": 0.8529411764705882,
+      "f1": 0.8978328173374613,
+      "graph_accuracy": 0.75,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 0.9433962264150944,
+      "recall": 0.8823529411764706,
+      "f1": 0.911854103343465,
+      "graph_accuracy": 0.65,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "junk+opaque+flatten": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.6945454545454546,
+      "recall": 0.5904173106646059,
+      "f1": 0.6382623224728489,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.6766256590509666,
+      "recall": 0.5950540958268934,
+      "f1": 0.6332236842105263,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.643510054844607,
+      "recall": 0.5440494590417311,
+      "f1": 0.5896147403685092,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.5873983739837398,
+      "recall": 0.446676970633694,
+      "f1": 0.5074626865671642,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.6648550724637681,
+      "recall": 0.5672333848531684,
+      "f1": 0.6121768140116763,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 0.6886446886446886,
+      "recall": 0.5811437403400309,
+      "f1": 0.6303436714165969,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.6931818181818182,
+      "recall": 0.5656877897990726,
+      "f1": 0.6229787234042554,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.6934579439252336,
+      "recall": 0.5734157650695518,
+      "f1": 0.6277495769881557,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 0.7106690777576854,
+      "recall": 0.60741885625966,
+      "f1": 0.6549999999999999,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  },
+  "junk+opaque+flatten+encode": {
+    "frequency": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "graph_accuracy": 0.0,
+      "functions": 20
+    },
+    "gat_trace/seed=1": {
+      "precision": 0.6646464646464646,
+      "recall": 0.508500772797527,
+      "f1": 0.5761821366024518,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "gat_trace/seed=2": {
+      "precision": 0.6813186813186813,
+      "recall": 0.5749613601236476,
+      "f1": 0.6236378876781224,
+      "graph_accuracy": 0.15,
+      "functions": 20
+    },
+    "gat_trace/seed=3": {
+      "precision": 0.663003663003663,
+      "recall": 0.5595054095826894,
+      "f1": 0.6068734283319364,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gcn_trace/seed=1": {
+      "precision": 0.613588110403397,
+      "recall": 0.446676970633694,
+      "f1": 0.516994633273703,
+      "graph_accuracy": 0.25,
+      "functions": 20
+    },
+    "gcn_trace/seed=2": {
+      "precision": 0.6566604127579737,
+      "recall": 0.5409582689335394,
+      "f1": 0.5932203389830508,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "gcn_trace/seed=3": {
+      "precision": 0.6760828625235404,
+      "recall": 0.5548686244204019,
+      "f1": 0.6095076400679118,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=1": {
+      "precision": 0.6987060998151571,
+      "recall": 0.5842349304482226,
+      "f1": 0.6363636363636364,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=2": {
+      "precision": 0.7001934235976789,
+      "recall": 0.5595054095826894,
+      "f1": 0.6219931271477663,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "graphsage_trace/seed=3": {
+      "precision": 0.6886792452830188,
+      "recall": 0.5641421947449768,
+      "f1": 0.6202209005947323,
+      "graph_accuracy": 0.2,
+      "functions": 20
+    },
+    "oracle": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "graph_accuracy": 1.0,
+      "functions": 20
+    }
+  }
+}

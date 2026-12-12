@@ -1,0 +1,61 @@
+{
+  "dataset_config": "full",
+  "dataset_manifest_sha256": "92c35f4e2ba6a2811f7d775c1625a73790eba7e4dab1d49b10fe07177ff30d2a",
+  "device": "cuda",
+  "environment": {
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "numpy": "2.5.4",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0+cu132",
+    "torch_geometric": "2.8.1",
+    "xgboost": "3.4.1"
+  },
+  "git_sha": null,
+  "hparams": {
+    "batch_size": 64,
+    "cnn": {
+      "channels": 128,
+      "kernels": [
+        3,
+        5,
+        7
+      ],
+      "n_blocks": 3
+    },
+    "d_model": 128,
+    "dropout": 0.1,
+    "lstm": {
+      "dropout": 0.2,
+      "hidden": 128,
+      "num_layers": 2
+    },
+    "max_epochs": 50,
+    "optimizer": {
+      "grad_clip": 1.0,
+      "lr": 0.0003,
+      "warmup_steps": 500,
+      "weight_decay": 0.01
+    },
+    "patience": 5,
+    "t2": {
+      "context": 8,
+      "n_contexts": 32
+    },
+    "t3": {
+      "stride": 64,
+      "window": 128
+    },
+    "transformer": {
+      "dim_feedforward": 512,
+      "nhead": 4,
+      "num_layers": 4
+    }
+  },
+  "model": "transformer",
+  "seed": 1,
+  "task": "t2_opcode",
+  "visibility": "L3"
+}

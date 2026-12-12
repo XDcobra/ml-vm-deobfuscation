@@ -1,0 +1,17 @@
+{
+  "content_sha256": "5683c106f20911893e1229c62824d6b12c14b49078c72b7c19808cc06efe71bb",
+  "configs": 32,
+  "counts": {
+    "builds": 3744,
+    "configs": 32,
+    "functions": 24,
+    "inputs_per_fn": 12,
+    "seeds": 5,
+    "steps": 156216955,
+    "traces": 44928
+  },
+  "max_steps": 1000000,
+  "seed_base": 20261115,
+  "skipped": 0,
+  "size_bytes": 36315456722
+}

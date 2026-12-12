@@ -1,0 +1,719 @@
+{
+  "analysts": {
+    "R1": {
+      "t2/full": {
+        "score": [
+          0.9989097592125346,
+          0.0015418333078858002
+        ]
+      },
+      "t2/full_extended": {
+        "score": [
+          1.0,
+          0.0
+        ]
+      },
+      "t2/permute": {
+        "score": [
+          0.9038021738504831,
+          0.0026215350428485055
+        ]
+      },
+      "t3/full": {
+        "roc_auc": [
+          0.9960731030165103,
+          1.0270418246723496e-05
+        ],
+        "score": [
+          0.8083469199731562,
+          0.0009298782214097489
+        ]
+      },
+      "t3/full_extended": {
+        "roc_auc": [
+          0.9933157413686712,
+          8.285632437260883e-06
+        ],
+        "score": [
+          0.7959551926064109,
+          0.001295198626105505
+        ]
+      },
+      "t3/junk": {
+        "roc_auc": [
+          0.9999947920735358,
+          4.012976852691306e-06
+        ],
+        "score": [
+          0.9904677352182416,
+          0.0020087570241896224
+        ]
+      }
+    },
+    "R2": {
+      "t2/full": {
+        "k_true": 18,
+        "n_bytes": 495,
+        "pooled": {
+          "ami": [
+            0.9191264388403685,
+            0.0077461752203285324
+          ],
+          "hungarian_macro_f1": [
+            0.8306496294519409,
+            0.016079852233979525
+          ],
+          "k": 32
+        },
+        "single_build": {
+          "ami": [
+            0.7581795153815624,
+            0.05789692361954618
+          ],
+          "hungarian_macro_f1": [
+            0.6672099284158108,
+            0.056681439703402565
+          ]
+        }
+      },
+      "t2/full_extended": {
+        "k_true": 18,
+        "n_bytes": 499,
+        "pooled": {
+          "ami": [
+            0.9055640050379737,
+            0.004184384363362248
+          ],
+          "hungarian_macro_f1": [
+            0.8677795996174026,
+            0.004773012576624635
+          ],
+          "k": 48
+        },
+        "single_build": {
+          "ami": [
+            0.7719501886403561,
+            0.0803780969665942
+          ],
+          "hungarian_macro_f1": [
+            0.6975377567693745,
+            0.09011766474346176
+          ]
+        }
+      },
+      "t2/permute": {
+        "k_true": 18,
+        "n_bytes": 390,
+        "pooled": {
+          "ami": [
+            0.7710328412510008,
+            0.0024706771003897227
+          ],
+          "hungarian_macro_f1": [
+            0.7703357105335518,
+            0.005618074295977238
+          ],
+          "k": 48
+        },
+        "single_build": {
+          "ami": [
+            0.4944736107384674,
+            0.13170666326373198
+          ],
+          "hungarian_macro_f1": [
+            0.5432725064514279,
+            0.2316872804366072
+          ]
+        }
+      },
+      "t3/full": {
+        "dataflow_rule_f1": 0.41467576791808874,
+        "isolation_forest": {
+          "f1": [
+            0.2566377510133649,
+            0.057268448288715246
+          ],
+          "roc_auc": [
+            0.527033516571734,
+            0.022987470037032918
+          ]
+        }
+      },
+      "t3/full_extended": {
+        "dataflow_rule_f1": 0.23722627737226276,
+        "isolation_forest": {
+          "f1": [
+            0.22293292275540375,
+            0.004961057531317141
+          ],
+          "roc_auc": [
+            0.6066033963996227,
+            0.00541988026420401
+          ]
+        }
+      },
+      "t3/junk": {
+        "dataflow_rule_f1": 0.6382428940568475,
+        "isolation_forest": {
+          "f1": [
+            0.0,
+            0.0
+          ],
+          "roc_auc": [
+            0.4014139520349973,
+            0.011450212644748959
+          ]
+        }
+      }
+    },
+    "R3": {
+      "t2/full": {
+        "coverage": [
+          0.9313131313131315,
+          2.220446049250313e-16
+        ],
+        "programs_per_draw": [
+          [
+            "bit_length",
+            "reverse_digits",
+            "gcd",
+            "popcount"
+          ],
+          [
+            "popcount",
+            "gcd",
+            "fletcher16",
+            "traffic_fsm"
+          ],
+          [
+            "pow_by_squaring",
+            "tri_classify",
+            "lcg_prng",
+            "bit_length"
+          ],
+          [
+            "sum_digits",
+            "bit_length",
+            "popcount",
+            "ackermann"
+          ],
+          [
+            "gcd",
+            "count_divisors",
+            "pow_by_squaring",
+            "bit_length"
+          ],
+          [
+            "fletcher16",
+            "popcount",
+            "is_prime",
+            "pow_by_squaring"
+          ],
+          [
+            "count_divisors",
+            "popcount",
+            "fletcher16",
+            "is_prime"
+          ],
+          [
+            "pow_by_squaring",
+            "count_divisors",
+            "ackermann",
+            "gcd"
+          ],
+          [
+            "lcg_prng",
+            "gcd",
+            "collatz_len",
+            "fletcher16"
+          ],
+          [
+            "bit_length",
+            "reverse_digits",
+            "pow_by_squaring",
+            "factorial_rec"
+          ]
+        ],
+        "rows_seen": 461,
+        "score": [
+          0.9354356379543216,
+          0.021651901512992327
+        ],
+        "score_full_coverage": [
+          0.8169832001489304,
+          0.012220363017222237
+        ]
+      },
+      "t2/full_extended": {
+        "coverage": [
+          0.9438877755511023,
+          0.0
+        ],
+        "programs_per_draw": [
+          [
+            "bit_length",
+            "reverse_digits",
+            "gcd",
+            "popcount"
+          ],
+          [
+            "popcount",
+            "gcd",
+            "fletcher16",
+            "traffic_fsm"
+          ],
+          [
+            "pow_by_squaring",
+            "tri_classify",
+            "lcg_prng",
+            "bit_length"
+          ],
+          [
+            "sum_digits",
+            "bit_length",
+            "popcount",
+            "ackermann"
+          ],
+          [
+            "gcd",
+            "count_divisors",
+            "pow_by_squaring",
+            "bit_length"
+          ],
+          [
+            "fletcher16",
+            "popcount",
+            "is_prime",
+            "pow_by_squaring"
+          ],
+          [
+            "count_divisors",
+            "popcount",
+            "fletcher16",
+            "is_prime"
+          ],
+          [
+            "pow_by_squaring",
+            "count_divisors",
+            "ackermann",
+            "gcd"
+          ],
+          [
+            "lcg_prng",
+            "gcd",
+            "collatz_len",
+            "fletcher16"
+          ],
+          [
+            "bit_length",
+            "reverse_digits",
+            "pow_by_squaring",
+            "factorial_rec"
+          ]
+        ],
+        "rows_seen": 471,
+        "score": [
+          0.9365128724235048,
+          0.02926034885529172
+        ],
+        "score_full_coverage": [
+          0.8706022295237306,
+          0.023345402918567876
+        ]
+      },
+      "t2/permute": {
+        "coverage": [
+          0.7692307692307693,
+          0.0
+        ],
+        "programs_per_draw": [
+          [
+            "bit_length",
+            "reverse_digits",
+            "gcd",
+            "popcount"
+          ],
+          [
+            "popcount",
+            "gcd",
+            "fletcher16",
+            "traffic_fsm"
+          ],
+          [
+            "pow_by_squaring",
+            "tri_classify",
+            "lcg_prng",
+            "bit_length"
+          ],
+          [
+            "sum_digits",
+            "bit_length",
+            "popcount",
+            "ackermann"
+          ],
+          [
+            "gcd",
+            "count_divisors",
+            "pow_by_squaring",
+            "bit_length"
+          ],
+          [
+            "fletcher16",
+            "popcount",
+            "is_prime",
+            "pow_by_squaring"
+          ],
+          [
+            "count_divisors",
+            "popcount",
+            "fletcher16",
+            "is_prime"
+          ],
+          [
+            "pow_by_squaring",
+            "count_divisors",
+            "ackermann",
+            "gcd"
+          ],
+          [
+            "lcg_prng",
+            "gcd",
+            "collatz_len",
+            "fletcher16"
+          ],
+          [
+            "bit_length",
+            "reverse_digits",
+            "pow_by_squaring",
+            "factorial_rec"
+          ]
+        ],
+        "rows_seen": 300,
+        "score": [
+          0.6349913288460182,
+          0.03575768275325214
+        ],
+        "score_full_coverage": [
+          0.4806524773259729,
+          0.0260227323913396
+        ]
+      },
+      "t3/full": {
+        "coverage": [
+          0.7496625725469024,
+          0.0
+        ],
+        "programs_per_draw": [
+          [
+            "bit_length",
+            "reverse_digits",
+            "gcd",
+            "popcount"
+          ],
+          [
+            "popcount",
+            "gcd",
+            "fletcher16",
+            "traffic_fsm"
+          ],
+          [
+            "pow_by_squaring",
+            "tri_classify",
+            "lcg_prng",
+            "bit_length"
+          ],
+          [
+            "sum_digits",
+            "bit_length",
+            "popcount",
+            "ackermann"
+          ],
+          [
+            "gcd",
+            "count_divisors",
+            "pow_by_squaring",
+            "bit_length"
+          ],
+          [
+            "fletcher16",
+            "popcount",
+            "is_prime",
+            "pow_by_squaring"
+          ],
+          [
+            "count_divisors",
+            "popcount",
+            "fletcher16",
+            "is_prime"
+          ],
+          [
+            "pow_by_squaring",
+            "count_divisors",
+            "ackermann",
+            "gcd"
+          ],
+          [
+            "lcg_prng",
+            "gcd",
+            "collatz_len",
+            "fletcher16"
+          ],
+          [
+            "bit_length",
+            "reverse_digits",
+            "pow_by_squaring",
+            "factorial_rec"
+          ]
+        ],
+        "roc_auc": [
+          0.9918674490881599,
+          0.0017136570918931374
+        ],
+        "rows_seen": 22217,
+        "score": [
+          0.7151288777655259,
+          0.02545328253820634
+        ],
+        "score_full_coverage": [
+          0.602286710311162,
+          0.02281913726111687
+        ]
+      },
+      "t3/full_extended": {
+        "coverage": [
+          0.7576221847709516,
+          1.1102230246251565e-16
+        ],
+        "programs_per_draw": [
+          [
+            "bit_length",
+            "reverse_digits",
+            "gcd",
+            "popcount"
+          ],
+          [
+            "popcount",
+            "gcd",
+            "fletcher16",
+            "traffic_fsm"
+          ],
+          [
+            "pow_by_squaring",
+            "tri_classify",
+            "lcg_prng",
+            "bit_length"
+          ],
+          [
+            "sum_digits",
+            "bit_length",
+            "popcount",
+            "ackermann"
+          ],
+          [
+            "gcd",
+            "count_divisors",
+            "pow_by_squaring",
+            "bit_length"
+          ],
+          [
+            "fletcher16",
+            "popcount",
+            "is_prime",
+            "pow_by_squaring"
+          ],
+          [
+            "count_divisors",
+            "popcount",
+            "fletcher16",
+            "is_prime"
+          ],
+          [
+            "pow_by_squaring",
+            "count_divisors",
+            "ackermann",
+            "gcd"
+          ],
+          [
+            "lcg_prng",
+            "gcd",
+            "collatz_len",
+            "fletcher16"
+          ],
+          [
+            "bit_length",
+            "reverse_digits",
+            "pow_by_squaring",
+            "factorial_rec"
+          ]
+        ],
+        "roc_auc": [
+          0.9862087411391572,
+          0.009801642401219083
+        ],
+        "rows_seen": 39560,
+        "score": [
+          0.7488154278481381,
+          0.014149582889693502
+        ],
+        "score_full_coverage": [
+          0.6309359972507116,
+          0.01239841004837987
+        ]
+      },
+      "t3/junk": {
+        "coverage": [
+          0.6944809461235216,
+          1.1102230246251565e-16
+        ],
+        "programs_per_draw": [
+          [
+            "bit_length",
+            "reverse_digits",
+            "gcd",
+            "popcount"
+          ],
+          [
+            "popcount",
+            "gcd",
+            "fletcher16",
+            "traffic_fsm"
+          ],
+          [
+            "pow_by_squaring",
+            "tri_classify",
+            "lcg_prng",
+            "bit_length"
+          ],
+          [
+            "sum_digits",
+            "bit_length",
+            "popcount",
+            "ackermann"
+          ],
+          [
+            "gcd",
+            "count_divisors",
+            "pow_by_squaring",
+            "bit_length"
+          ],
+          [
+            "fletcher16",
+            "popcount",
+            "is_prime",
+            "pow_by_squaring"
+          ],
+          [
+            "count_divisors",
+            "popcount",
+            "fletcher16",
+            "is_prime"
+          ],
+          [
+            "pow_by_squaring",
+            "count_divisors",
+            "ackermann",
+            "gcd"
+          ],
+          [
+            "lcg_prng",
+            "gcd",
+            "collatz_len",
+            "fletcher16"
+          ],
+          [
+            "bit_length",
+            "reverse_digits",
+            "pow_by_squaring",
+            "factorial_rec"
+          ]
+        ],
+        "roc_auc": [
+          0.9953076712593354,
+          0.0016074495881613106
+        ],
+        "rows_seen": 1057,
+        "score": [
+          0.9526945015495583,
+          0.024201259577255874
+        ],
+        "score_full_coverage": [
+          0.7912606805960449,
+          0.016688784198088332
+        ]
+      }
+    },
+    "R4": {
+      "t2/full": {
+        "score": [
+          0.9279934760250016,
+          0.00012067865197842304
+        ]
+      },
+      "t2/full_extended": {
+        "score": [
+          0.9278197399302045,
+          0.003958052738810586
+        ]
+      },
+      "t2/permute": {
+        "score": [
+          0.5267829221939248,
+          0.009291437541461675
+        ]
+      },
+      "t3/full": {
+        "roc_auc": [
+          0.8749021646484043,
+          0.000384225657681648
+        ],
+        "score": [
+          0.1925181920255954,
+          0.0010656424593134825
+        ]
+      },
+      "t3/full_extended": {
+        "roc_auc": [
+          0.8779635782374937,
+          0.0005466187771007106
+        ],
+        "score": [
+          0.228157584931064,
+          0.0010249028571248698
+        ]
+      },
+      "t3/junk": {
+        "roc_auc": [
+          0.7525395151420461,
+          0.001473375287303348
+        ],
+        "score": [
+          0.6384795144294994,
+          5.1138746604825155e-05
+        ]
+      }
+    }
+  },
+  "dataset_hash": "92c35f4e2ba6a2811f7d775c1625a73790eba7e4dab1d49b10fe07177ff30d2a",
+  "draws": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "scarce": {
+    "inputs": 3,
+    "programs": 4,
+    "trace_fraction": 0.3
+  },
+  "seeds": [
+    1,
+    2,
+    3
+  ]
+}

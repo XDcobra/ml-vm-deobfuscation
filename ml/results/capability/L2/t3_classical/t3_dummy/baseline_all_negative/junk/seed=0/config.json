@@ -1,0 +1,19 @@
+{
+  "dataset_config": "junk",
+  "dataset_manifest_sha256": "92c35f4e2ba6a2811f7d775c1625a73790eba7e4dab1d49b10fe07177ff30d2a",
+  "environment": {
+    "numpy": "2.5.4",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.12",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0",
+    "torch_geometric": "2.8.1",
+    "xgboost": "3.4.1"
+  },
+  "git_sha": "54ab9385f20787ef23e85b3587797788a647d7eb",
+  "hparams": {},
+  "model": "baseline_all_negative",
+  "seed": 0,
+  "task": "t3_dummy",
+  "visibility": "L2"
+}

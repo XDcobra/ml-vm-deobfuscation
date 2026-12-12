@@ -1,0 +1,46 @@
+{
+  "task": "t2",
+  "model": "random_forest",
+  "seed": 1,
+  "matrix": {
+    "permute": {
+      "encode+permute": 0.8956044279573692,
+      "flatten+permute": 0.9212508884150675,
+      "full": 0.9542340284028745,
+      "full@chain": 0.880420035050031,
+      "full_extended": 0.9548664982967333,
+      "junk+permute": 0.9060817184090484,
+      "opaque+permute": 0.831863965449089,
+      "permute": 0.9033102699769366,
+      "shuffle+permute": 0.9033102699769366,
+      "subst+permute": 0.9073194125463071,
+      "transpose+permute": 0.9082568171581027
+    },
+    "full": {
+      "encode+permute": 0.9711256104787745,
+      "flatten+permute": 0.9198180636777127,
+      "full": 0.996729277637604,
+      "full@chain": 0.88049669628617,
+      "full_extended": 0.996729277637604,
+      "junk+permute": 0.9175660451442962,
+      "opaque+permute": 0.8663091929682317,
+      "permute": 0.931377935631867,
+      "shuffle+permute": 0.9328216809996069,
+      "subst+permute": 0.930630621450504,
+      "transpose+permute": 0.9336798794753167
+    },
+    "full_extended": {
+      "encode+permute": 0.8996668034258215,
+      "flatten+permute": 0.8824189546746138,
+      "full": 1.0,
+      "full@chain": 0.9186602870813396,
+      "full_extended": 1.0,
+      "junk+permute": 0.8575681741330714,
+      "opaque+permute": 0.9055349980418752,
+      "permute": 0.8659479475241569,
+      "shuffle+permute": 0.8639851552387839,
+      "subst+permute": 0.8623508964360925,
+      "transpose+permute": 0.8818644579770595
+    }
+  }
+}

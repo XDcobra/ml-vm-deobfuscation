@@ -1,0 +1,60 @@
+{
+  "dataset_config": "junk+bogus",
+  "dataset_manifest_sha256": "101f0f001a35a9616486f5c990b555b19182f20391f39fa1e166896a51a0985a",
+  "device": "cuda",
+  "environment": {
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A4000",
+    "numpy": "1.26.4",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.35",
+    "python": "3.11.10",
+    "sklearn": "1.5.2",
+    "torch": "2.5.1+cu124",
+    "torch_geometric": null,
+    "xgboost": "2.1.3"
+  },
+  "git_sha": null,
+  "hparams": {
+    "batch_size": 64,
+    "cnn": {
+      "channels": 128,
+      "kernels": [
+        3,
+        5,
+        7
+      ],
+      "n_blocks": 3
+    },
+    "d_model": 128,
+    "dropout": 0.1,
+    "lstm": {
+      "dropout": 0.2,
+      "hidden": 128,
+      "num_layers": 2
+    },
+    "max_epochs": 50,
+    "optimizer": {
+      "grad_clip": 1.0,
+      "lr": 0.0003,
+      "warmup_steps": 500,
+      "weight_decay": 0.01
+    },
+    "patience": 5,
+    "t2": {
+      "context": 8,
+      "n_contexts": 32
+    },
+    "t3": {
+      "stride": 64,
+      "window": 128
+    },
+    "transformer": {
+      "dim_feedforward": 512,
+      "nhead": 4,
+      "num_layers": 4
+    }
+  },
+  "model": "lstm",
+  "seed": 2,
+  "task": "t3_dummy"
+}

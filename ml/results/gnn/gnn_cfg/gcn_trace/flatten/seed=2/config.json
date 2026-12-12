@@ -1,0 +1,31 @@
+{
+  "dataset_config": "flatten",
+  "dataset_manifest_sha256": "dc00b9d976fc9a00efe2fe5e7a41ae6914598ccaf26de94bab0fb6c931e124c0",
+  "environment": {
+    "cuda": "13.2",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "numpy": "2.5.4",
+    "platform": "Linux-5.15.0-191-generic-x86_64-with-glibc2.35",
+    "python": "3.12.16",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0+cu132",
+    "torch_geometric": "2.8.1",
+    "xgboost": "3.4.1"
+  },
+  "git_sha": null,
+  "hparams": {
+    "batch_size": 32,
+    "dropout": 0.3,
+    "gat_heads": 4,
+    "hidden": 64,
+    "lr": 0.001,
+    "max_epochs": 200,
+    "num_layers": 3,
+    "patience": 20,
+    "weight_decay": 0.0005
+  },
+  "model": "gcn_trace",
+  "seed": 2,
+  "task": "gnn_cfg",
+  "visibility": "L3"
+}

@@ -1,0 +1,34 @@
+{
+  "fold": 3,
+  "test_family": "F4",
+  "train": [
+    "ackermann",
+    "collatz_len",
+    "count_divisors",
+    "crc8_arith",
+    "factorial_rec",
+    "fib_iter",
+    "fib_rec",
+    "fletcher16",
+    "gcd",
+    "is_prime",
+    "isqrt_newton",
+    "largest_prime_factor",
+    "lcg_prng",
+    "mulmod_peasant",
+    "pow_by_squaring",
+    "seq_detect_fsm",
+    "traffic_fsm",
+    "tri_classify"
+  ],
+  "val": [
+    "bit_length",
+    "bit_reverse8",
+    "popcount"
+  ],
+  "test": [
+    "digital_root",
+    "reverse_digits",
+    "sum_digits"
+  ]
+}

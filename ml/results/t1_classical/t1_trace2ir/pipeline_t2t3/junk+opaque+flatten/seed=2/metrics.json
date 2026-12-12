@@ -1,0 +1,52 @@
+{
+  "config": "junk+opaque+flatten",
+  "headline": 0.8886020817654849,
+  "headline_name": "edit_similarity",
+  "model": "pipeline_t2t3",
+  "per_program": {
+    "bit_reverse8": 0.9371447028423772,
+    "crc8_arith": 0.7880400028990052,
+    "fib_rec": 0.9102007693471108,
+    "mulmod_peasant": 0.909718727147589
+  },
+  "regime": "generalist",
+  "rung": "classical",
+  "seed": 2,
+  "task": "t1_trace2ir",
+  "test": {
+    "all_windows": {
+      "bleu": 0.8399383547365327,
+      "edit_distance": 0.40586292320396367,
+      "edit_similarity": 0.8757333790777225,
+      "exact_match": 0.7473162675474814,
+      "n": 7266,
+      "sequence_accuracy": 0.7459754197680457
+    },
+    "bleu": 0.8311988756096526,
+    "buckets": {
+      "0-0": {
+        "edit_similarity": 0.8189269746646796,
+        "exact_match": 0.8189269746646796,
+        "n": 1342
+      },
+      "1-16": {
+        "edit_similarity": 0.8886020817654849,
+        "exact_match": 0.7310938555030385,
+        "n": 5924
+      }
+    },
+    "edit_distance": 0.4520594193112762,
+    "edit_similarity": 0.8886020817654849,
+    "empty_target_correct": 0.8189269746646796,
+    "empty_target_share": 0.18469584365538128,
+    "exact_match": 0.7310938555030385,
+    "n": 5924,
+    "per_program": {
+      "bit_reverse8": 0.9371447028423772,
+      "crc8_arith": 0.7880400028990052,
+      "fib_rec": 0.9102007693471108,
+      "mulmod_peasant": 0.909718727147589
+    },
+    "sequence_accuracy": 0.7459754197680457
+  }
+}

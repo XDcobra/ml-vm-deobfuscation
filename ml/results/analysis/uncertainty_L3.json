@@ -1,0 +1,337 @@
+{
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 20261207,
+  "dataset_hash": "92c35f4e2ba6a2811f7d775c1625a73790eba7e4dab1d49b10fe07177ff30d2a",
+  "level": "L3",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "tasks": {
+    "t2": {
+      "builds_per_program": {
+        "bit_reverse8": 5,
+        "crc8_arith": 5,
+        "fib_rec": 5,
+        "mulmod_peasant": 5
+      },
+      "configs": {
+        "full": {
+          "builds_only": [
+            0.9966503971671931,
+            1.0
+          ],
+          "hierarchical": [
+            0.9950202303143479,
+            1.0
+          ],
+          "lopo": {
+            "bit_reverse8": 0.9984279695654908,
+            "crc8_arith": 1.0,
+            "fib_rec": 0.9986913564090819,
+            "mulmod_peasant": 0.9984279695654908
+          },
+          "lopo_range": [
+            0.9984279695654908,
+            1.0
+          ],
+          "per_program": {
+            "bit_reverse8": 1.0,
+            "crc8_arith": 0.9960388195682314,
+            "fib_rec": 1.0,
+            "mulmod_peasant": 1.0
+          },
+          "per_seed": [
+            0.996729277637604,
+            1.0,
+            1.0
+          ],
+          "point": 0.9989097592125346
+        },
+        "full_extended": {
+          "builds_only": [
+            1.0,
+            1.0
+          ],
+          "hierarchical": [
+            1.0,
+            1.0
+          ],
+          "lopo": {
+            "bit_reverse8": 1.0,
+            "crc8_arith": 1.0,
+            "fib_rec": 1.0,
+            "mulmod_peasant": 1.0
+          },
+          "lopo_range": [
+            1.0,
+            1.0
+          ],
+          "per_program": {
+            "bit_reverse8": 1.0,
+            "crc8_arith": 1.0,
+            "fib_rec": 1.0,
+            "mulmod_peasant": 1.0
+          },
+          "per_seed": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "point": 1.0
+        },
+        "permute": {
+          "builds_only": [
+            0.8991380970724192,
+            0.908353712147652
+          ],
+          "hierarchical": [
+            0.8447492850105094,
+            1.0
+          ],
+          "lopo": {
+            "bit_reverse8": 0.8937934145746329,
+            "crc8_arith": 1.0,
+            "fib_rec": 0.8893874926963162,
+            "mulmod_peasant": 0.8777819758394313
+          },
+          "lopo_range": [
+            0.8777819758394313,
+            1.0
+          ],
+          "per_program": {
+            "bit_reverse8": 1.0,
+            "crc8_arith": 0.8238044735211522,
+            "fib_rec": 1.0,
+            "mulmod_peasant": 1.0
+          },
+          "per_seed": [
+            0.9033102699769366,
+            0.9008658008658007,
+            0.9072304507087117
+          ],
+          "point": 0.9038021738504831
+        }
+      },
+      "contrasts": {
+        "full-permute": {
+          "builds_only": [
+            0.09135512398268167,
+            0.09953158643663684
+          ],
+          "hierarchical": [
+            0.0,
+            0.15202699681928125
+          ],
+          "lopo": {
+            "bit_reverse8": 0.10463455499085794,
+            "crc8_arith": 0.0,
+            "fib_rec": 0.10930386371276568,
+            "mulmod_peasant": 0.12064599372605955
+          },
+          "per_program": {
+            "bit_reverse8": 0.0,
+            "crc8_arith": 0.1722343460470792,
+            "fib_rec": 0.0,
+            "mulmod_peasant": 0.0
+          },
+          "point": 0.09510758536205144,
+          "programs_same_sign": 1,
+          "share_positive_hierarchical": 0.6905
+        },
+        "full_extended-full": {
+          "builds_only": [
+            0.0,
+            0.0033496028328069416
+          ],
+          "hierarchical": [
+            0.0,
+            0.004979769685652058
+          ],
+          "lopo": {
+            "bit_reverse8": 0.001572030434509153,
+            "crc8_arith": 0.0,
+            "fib_rec": 0.0013086435909180905,
+            "mulmod_peasant": 0.001572030434509153
+          },
+          "per_program": {
+            "bit_reverse8": 0.0,
+            "crc8_arith": 0.0039611804317686294,
+            "fib_rec": 0.0,
+            "mulmod_peasant": 0.0
+          },
+          "point": 0.0010902407874654463,
+          "programs_same_sign": 1,
+          "share_positive_hierarchical": 0.53
+        }
+      },
+      "programs": [
+        "bit_reverse8",
+        "crc8_arith",
+        "fib_rec",
+        "mulmod_peasant"
+      ]
+    },
+    "t3": {
+      "builds_per_program": {
+        "bit_reverse8": 5,
+        "crc8_arith": 5,
+        "fib_rec": 5,
+        "mulmod_peasant": 5
+      },
+      "configs": {
+        "full": {
+          "builds_only": [
+            0.7926307618268549,
+            0.8234999174225871
+          ],
+          "hierarchical": [
+            0.7725755706409597,
+            0.8295506530376204
+          ],
+          "lopo": {
+            "bit_reverse8": 0.8150245071873691,
+            "crc8_arith": 0.8074615143700129,
+            "fib_rec": 0.8087761857792922,
+            "mulmod_peasant": 0.8009731850427254
+          },
+          "lopo_range": [
+            0.8009731850427254,
+            0.8150245071873691
+          ],
+          "per_program": {
+            "bit_reverse8": 0.782422080926568,
+            "crc8_arith": 0.8091767419498512,
+            "mulmod_peasant": 0.82732781607021
+          },
+          "per_seed": [
+            0.8093506493506494,
+            0.8085808580858086,
+            0.807109252483011
+          ],
+          "point": 0.8083469199731562
+        },
+        "full_extended": {
+          "builds_only": [
+            0.7850367995316816,
+            0.8060190819864279
+          ],
+          "hierarchical": [
+            0.7713809790754976,
+            0.826414817588192
+          ],
+          "lopo": {
+            "bit_reverse8": 0.7913834453980577,
+            "crc8_arith": 0.8167531296486766,
+            "fib_rec": 0.7971125363868818,
+            "mulmod_peasant": 0.7861324513041379
+          },
+          "lopo_range": [
+            0.7861324513041379,
+            0.8167531296486766
+          ],
+          "per_program": {
+            "bit_reverse8": 0.8141428265279744,
+            "crc8_arith": 0.7776668130118699,
+            "fib_rec": 0.4205128205128205,
+            "mulmod_peasant": 0.8233694453653037
+          },
+          "per_seed": [
+            0.7976850735471425,
+            0.7945687704299723,
+            0.7956117338421178
+          ],
+          "point": 0.7959551926064109
+        },
+        "junk": {
+          "builds_only": [
+            0.9888598473971361,
+            0.9918294358372514
+          ],
+          "hierarchical": [
+            0.9814463907373057,
+            1.0
+          ],
+          "lopo": {
+            "bit_reverse8": 0.9881259286677434,
+            "crc8_arith": 1.0,
+            "fib_rec": 0.9904677352182416,
+            "mulmod_peasant": 0.9866130849210544
+          },
+          "lopo_range": [
+            0.9866130849210544,
+            1.0
+          ],
+          "per_program": {
+            "bit_reverse8": 1.0,
+            "crc8_arith": 0.9814848908677981,
+            "mulmod_peasant": 1.0
+          },
+          "per_seed": [
+            0.9901380670611439,
+            0.9930761622156281,
+            0.9881889763779528
+          ],
+          "point": 0.9904677352182416
+        }
+      },
+      "contrasts": {
+        "full-junk": {
+          "builds_only": [
+            -0.19779256674715204,
+            -0.16685536500213677
+          ],
+          "hierarchical": [
+            -0.22714029691751247,
+            -0.16357113261510353
+          ],
+          "lopo": {
+            "bit_reverse8": -0.17310142148037433,
+            "crc8_arith": -0.1925384856299871,
+            "fib_rec": -0.18169154943894938,
+            "mulmod_peasant": -0.18563989987832896
+          },
+          "per_program": {
+            "bit_reverse8": -0.21757791907343205,
+            "crc8_arith": -0.17230814891794688,
+            "mulmod_peasant": -0.17267218392979
+          },
+          "point": -0.1821208152450854,
+          "programs_same_sign": 3,
+          "share_positive_hierarchical": 0.0
+        },
+        "full_extended-full": {
+          "builds_only": [
+            -0.030174416510799548,
+            0.004589609561452136
+          ],
+          "hierarchical": [
+            -0.03871751675196827,
+            0.03814410008034824
+          ],
+          "lopo": {
+            "bit_reverse8": -0.023641061789311357,
+            "crc8_arith": 0.009291615278663734,
+            "fib_rec": -0.01166364939241038,
+            "mulmod_peasant": -0.01484073373858752
+          },
+          "per_program": {
+            "bit_reverse8": 0.031720745601406475,
+            "crc8_arith": -0.031509928937981324,
+            "mulmod_peasant": -0.003958370704906344
+          },
+          "point": -0.01239172736674532,
+          "programs_same_sign": 2,
+          "share_positive_hierarchical": 0.2898041185334003
+        }
+      },
+      "programs": [
+        "bit_reverse8",
+        "crc8_arith",
+        "fib_rec",
+        "mulmod_peasant"
+      ]
+    }
+  }
+}

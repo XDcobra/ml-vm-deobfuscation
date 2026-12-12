@@ -1,0 +1,2906 @@
+{
+  "_meta": {
+    "bound": 0.995,
+    "logit_clip": 0.001,
+    "t1_bucket": "1-16",
+    "t1_min_windows": 100
+  },
+  "t1/pipeline_t2t3": {
+    "chain": [
+      {
+        "config": "junk+opaque",
+        "logit_marginal": null,
+        "marginal": null,
+        "score": 0.8684631758811735,
+        "se": 0.009987038723512838
+      },
+      {
+        "config": "junk+opaque+flatten",
+        "logit_marginal": 0.15087126714580634,
+        "marginal": 0.0162978535962639,
+        "score": 0.8847610294774374,
+        "se": 0.0024235471645011834
+      },
+      {
+        "config": "junk+opaque+flatten+encode",
+        "logit_marginal": -0.8255310074125857,
+        "marginal": -0.11397080826814365,
+        "score": 0.7707902212092937,
+        "se": 0.0007735496136204357
+      },
+      {
+        "config": "full",
+        "logit_marginal": 0.0,
+        "marginal": 0.0,
+        "score": 0.7707902212092937,
+        "se": 0.0007735496136204357
+      }
+    ],
+    "configs": [
+      "flatten",
+      "full",
+      "junk+opaque",
+      "junk+opaque+flatten",
+      "junk+opaque+flatten+encode"
+    ],
+    "excluded": {
+      "junk": "fewer than 100 windows with 1-16 original steps",
+      "permute": "fewer than 100 windows with 1-16 original steps",
+      "plain": "fewer than 100 windows with 1-16 original steps"
+    },
+    "full_additivity": null,
+    "interactions": [],
+    "pi_ref": null,
+    "placebo": null,
+    "prevalence": {},
+    "t3_cells": {}
+  },
+  "t1/transformer": {
+    "chain": [
+      {
+        "config": "junk+opaque",
+        "logit_marginal": null,
+        "marginal": null,
+        "score": 0.605308501231675,
+        "se": 0.002431638433702903
+      },
+      {
+        "config": "junk+opaque+flatten",
+        "logit_marginal": 0.5830771560198551,
+        "marginal": 0.12785076087443303,
+        "score": 0.733159262106108,
+        "se": 0.0030639198243923946
+      },
+      {
+        "config": "junk+opaque+flatten+encode",
+        "logit_marginal": -0.0751581550947894,
+        "marginal": -0.014958792143054178,
+        "score": 0.7182004699630539,
+        "se": 0.005772344204758234
+      },
+      {
+        "config": "full",
+        "logit_marginal": -0.12094539868574972,
+        "marginal": -0.025110025421439364,
+        "score": 0.6930904445416145,
+        "se": 0.0126241674371174
+      }
+    ],
+    "configs": [
+      "flatten",
+      "full",
+      "junk+opaque",
+      "junk+opaque+flatten",
+      "junk+opaque+flatten+encode"
+    ],
+    "excluded": {
+      "junk": "fewer than 100 windows with 1-16 original steps",
+      "permute": "fewer than 100 windows with 1-16 original steps",
+      "plain": "fewer than 100 windows with 1-16 original steps"
+    },
+    "full_additivity": null,
+    "interactions": [],
+    "pi_ref": null,
+    "placebo": null,
+    "prevalence": {},
+    "t3_cells": {}
+  },
+  "t2/random_forest": {
+    "chain": [
+      {
+        "config": "full",
+        "logit_marginal": null,
+        "marginal": null,
+        "score": 0.9989097592125346,
+        "se": 0.0010902407874653353
+      }
+    ],
+    "configs": [
+      "encode+permute",
+      "flatten+permute",
+      "full",
+      "full_extended",
+      "junk+permute",
+      "opaque+permute",
+      "permute",
+      "shuffle+permute",
+      "subst+permute",
+      "transpose+permute"
+    ],
+    "excluded": {},
+    "full_additivity": {
+      "additive_prediction": 1.0144294180028455,
+      "anchor": "permute",
+      "at_bound": true,
+      "deviation": -0.015519658790310809,
+      "effects": {
+        "encode": 0.011480478898725721,
+        "flatten": 0.013785925661331078,
+        "junk": -0.0057128212543623436,
+        "opaque": 0.08831544001216196
+      },
+      "logit_additive_prediction": 0.9960156310835088,
+      "logit_deviation": 1.2988818493091308,
+      "logit_effects": {
+        "encode": 0.14367889269869716,
+        "flatten": 0.17471944441591836,
+        "junk": -0.06566461684978453,
+        "opaque": 2.996307939222388
+      },
+      "logit_se": 1.020584364823124,
+      "not_robust_because": [
+        "|I| <= 2 SE (seeds)",
+        "sign differs across programs",
+        "sign flips on the logit scale"
+      ],
+      "programs": {
+        "consistent": false,
+        "n": 4,
+        "n_neg": 0,
+        "n_pos": 3,
+        "per_program": {
+          "bit_reverse8": 0.02378229581980662,
+          "crc8_arith": 0.06120983131724689,
+          "fib_rec": 0.006258503401360471,
+          "mulmod_peasant": 0.0
+        }
+      },
+      "robust": false,
+      "s_anchor": 0.9065603946849891,
+      "s_full": 0.9989097592125346,
+      "se": 0.009686252494813143,
+      "se_replicate": 0.009686252494813143
+    },
+    "interactions": [],
+    "pi_ref": null,
+    "placebo": null,
+    "prevalence": {},
+    "t3_cells": {}
+  },
+  "t2/transformer": {
+    "chain": [
+      {
+        "config": "full",
+        "logit_marginal": null,
+        "marginal": null,
+        "score": 0.9860384752676485,
+        "se": 0.0038290130626643113
+      }
+    ],
+    "configs": [
+      "encode+permute",
+      "flatten+permute",
+      "full",
+      "full_extended",
+      "junk+permute",
+      "opaque+permute",
+      "permute",
+      "shuffle+permute",
+      "subst+permute",
+      "transpose+permute"
+    ],
+    "excluded": {},
+    "full_additivity": {
+      "additive_prediction": 1.0887772907113307,
+      "anchor": "permute",
+      "at_bound": false,
+      "deviation": -0.10273881544368213,
+      "effects": {
+        "encode": 0.05336847567182035,
+        "flatten": 0.03581144967168337,
+        "junk": 0.025198488008804865,
+        "opaque": 0.1542755450785508
+      },
+      "logit_additive_prediction": 0.9890144169449299,
+      "logit_deviation": -0.24273506447320026,
+      "logit_effects": {
+        "encode": 0.41500838831436626,
+        "flatten": 0.2647447863175423,
+        "junk": 0.18118741123496696,
+        "opaque": 2.1220012436750872
+      },
+      "logit_se": 0.40401205316410455,
+      "not_robust_because": [],
+      "programs": {
+        "consistent": true,
+        "n": 4,
+        "n_neg": 4,
+        "n_pos": 0,
+        "per_program": {
+          "bit_reverse8": -0.16565188555903942,
+          "crc8_arith": -0.07197819786173021,
+          "fib_rec": -0.14069548944963506,
+          "mulmod_peasant": -0.006482102144092838
+        }
+      },
+      "robust": true,
+      "s_anchor": 0.8201233322804713,
+      "s_full": 0.9860384752676485,
+      "se": 0.0357255842343307,
+      "se_replicate": 0.0357255842343307
+    },
+    "interactions": [],
+    "pi_ref": null,
+    "placebo": null,
+    "prevalence": {},
+    "t3_cells": {}
+  },
+  "t3/random_forest": {
+    "chain": [
+      {
+        "config": "junk",
+        "logit_marginal": null,
+        "marginal": null,
+        "score": 0.9924309936436781,
+        "se": 0.002139990966664916
+      },
+      {
+        "config": "junk+opaque",
+        "logit_marginal": -1.400382041350544,
+        "marginal": -0.022442200538409285,
+        "score": 0.9699887931052689,
+        "se": 0.0025303324492192136
+      },
+      {
+        "config": "junk+opaque+flatten",
+        "logit_marginal": 0.21525043625531426,
+        "marginal": 0.0056705182442754465,
+        "score": 0.9756593113495443,
+        "se": 0.00204727544558891
+      },
+      {
+        "config": "junk+opaque+flatten+encode",
+        "logit_marginal": -2.25924927538429,
+        "marginal": -0.16849094990368452,
+        "score": 0.8071683614458598,
+        "se": 0.0009651592806382241
+      },
+      {
+        "config": "full",
+        "logit_marginal": 0.0,
+        "marginal": 0.0,
+        "score": 0.8071683614458598,
+        "se": 0.0009651592806382241
+      }
+    ],
+    "configs": [
+      "full",
+      "full_extended",
+      "junk",
+      "junk+bogus",
+      "junk+bogus+noise",
+      "junk+encode",
+      "junk+flatten",
+      "junk+flatten+encode",
+      "junk+noise",
+      "junk+opaque",
+      "junk+opaque+encode",
+      "junk+opaque+flatten",
+      "junk+opaque+flatten+encode",
+      "junk+permute"
+    ],
+    "excluded": {},
+    "full_additivity": {
+      "additive_prediction": 0.9265515385267712,
+      "anchor": "junk",
+      "at_bound": true,
+      "auc": {
+        "cells": [
+          0.9960877577783381,
+          0.9936655080531797,
+          1.0,
+          0.999814430353315,
+          0.999998698018384,
+          0.999998698018384
+        ],
+        "interaction": 0.002605215408611472,
+        "se": 6.637649970197974e-05,
+        "significant": true
+      },
+      "deviation": -0.1193831770809114,
+      "effects": {
+        "encode": -0.051006260934819525,
+        "flatten": 0.00756900635632185,
+        "opaque": -0.022442200538409285,
+        "permute": 0.0
+      },
+      "logit_additive_prediction": 0.9679337294111278,
+      "logit_deviation": -1.9756441026124825,
+      "logit_effects": {
+        "encode": -2.0990138309460544,
+        "flatten": 2.030659094429561,
+        "opaque": -1.400382041350544,
+        "permute": 0.0
+      },
+      "logit_se": 0.9058353886824837,
+      "not_robust_because": [
+        "not significant with the same sign at standardised prevalence"
+      ],
+      "prev_std": {
+        "cells": [
+          0.9338584528136614,
+          0.922585087274643,
+          1.0,
+          0.9855565904817217,
+          0.9924309936436781,
+          0.9924309936436781
+        ],
+        "interaction": 0.010578762344653048,
+        "pi_ref": 0.32982917214191854,
+        "se": 0.00911205347411049,
+        "significant": false
+      },
+      "programs": {
+        "consistent": true,
+        "n": 3,
+        "n_neg": 3,
+        "n_pos": 0,
+        "per_program": {
+          "bit_reverse8": -0.13266800390894318,
+          "crc8_arith": -0.11684130788615787,
+          "mulmod_peasant": -0.11063484761043396
+        }
+      },
+      "robust": false,
+      "s_anchor": 0.9924309936436781,
+      "s_full": 0.8071683614458598,
+      "se": 0.007562858214661379,
+      "se_replicate": 0.007562858214661379
+    },
+    "interactions": [
+      {
+        "A": "bogus",
+        "B": "noise",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.999998698018384,
+            0.996017276306234,
+            0.9924359074312296,
+            0.9856982484233302
+          ],
+          "interaction": -0.002756237295749364,
+          "se": 0.00040960699518135927,
+          "significant": true
+        },
+        "cells": [
+          0.9924309936436781,
+          0.9723830005120329,
+          0.9578649014865915,
+          0.9649596286950248
+        ],
+        "configs": [
+          "junk",
+          "junk+bogus",
+          "junk+noise",
+          "junk+bogus+noise"
+        ],
+        "effect_A": -0.020047993131645292,
+        "effect_B": -0.034566092157086614,
+        "interaction": 0.027142720340078585,
+        "kind": "pair",
+        "logit_interaction": 1.5065371734674797,
+        "logit_se": 0.3061713660042671,
+        "logit_significant": true,
+        "not_robust_because": [
+          "sign differs across programs",
+          "not significant with the same sign at standardised prevalence"
+        ],
+        "prev_std": {
+          "cells": [
+            0.9924309936436781,
+            0.8855298358971956,
+            0.9234781031140443,
+            0.8173278277455672
+          ],
+          "interaction": 0.0007508823780054685,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.013870530083146083,
+          "significant": false
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.7154811715481172,
+          0.49654491609081935,
+          0.7815378025273078
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 1,
+          "n_pos": 2,
+          "per_program": {
+            "bit_reverse8": -0.00412552340025607,
+            "crc8_arith": 0.04575376719659763,
+            "mulmod_peasant": 0.0031889950894238295
+          }
+        },
+        "robust": false,
+        "se": 0.004272325398458737,
+        "se_replicate": 0.004272325398458737,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "flatten",
+        "S": "junk",
+        "at_bound": true,
+        "auc": {
+          "cells": [
+            0.999998698018384,
+            0.9936655080531797,
+            1.0,
+            0.9952808267681684
+          ],
+          "interaction": 0.0016140167333728028,
+          "se": 5.879559085075015e-05,
+          "significant": true
+        },
+        "cells": [
+          0.9924309936436781,
+          0.9414247327088586,
+          1.0,
+          0.9187252053387098
+        ],
+        "configs": [
+          "junk",
+          "junk+encode",
+          "junk+flatten",
+          "junk+flatten+encode"
+        ],
+        "effect_A": -0.051006260934819525,
+        "effect_B": 0.00756900635632185,
+        "interaction": -0.030268533726470648,
+        "kind": "pair",
+        "logit_interaction": -2.3825898246445494,
+        "logit_se": 0.28735799949540536,
+        "logit_significant": true,
+        "not_robust_because": [
+          "not significant with the same sign at standardised prevalence"
+        ],
+        "prev_std": {
+          "cells": [
+            0.9924309936436781,
+            0.922585087274643,
+            1.0,
+            0.9370832829218516
+          ],
+          "interaction": 0.006929189290886817,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.0037446639826694814,
+          "significant": false
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.40587695133149676,
+          0.15570719602977667,
+          0.20275229357798166
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.05329847719182834,
+            "crc8_arith": -0.02143086260679561,
+            "mulmod_peasant": -0.030557246139252592
+          }
+        },
+        "robust": false,
+        "se": 0.0030121728764277125,
+        "se_replicate": 0.0030121728764277125,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "opaque",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.999998698018384,
+            0.9936655080531797,
+            0.999814430353315,
+            0.9947641777139165
+          ],
+          "interaction": 0.0012829373258058663,
+          "se": 9.204157537703754e-05,
+          "significant": true
+        },
+        "cells": [
+          0.9924309936436781,
+          0.9414247327088586,
+          0.9699887931052689,
+          0.8522216721905792
+        ],
+        "configs": [
+          "junk",
+          "junk+encode",
+          "junk+opaque",
+          "junk+opaque+encode"
+        ],
+        "effect_A": -0.051006260934819525,
+        "effect_B": -0.022442200538409285,
+        "interaction": -0.06676085997987014,
+        "kind": "pair",
+        "logit_interaction": 0.3754334938024826,
+        "logit_se": 0.3002094172716081,
+        "logit_significant": false,
+        "not_robust_because": [
+          "sign flips on the logit scale",
+          "not significant with the same sign at standardised prevalence"
+        ],
+        "prev_std": {
+          "cells": [
+            0.9924309936436781,
+            0.922585087274643,
+            0.9855565904817217,
+            0.9574486773660403
+          ],
+          "interaction": 0.04173799325335381,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.0044470584981030495,
+          "significant": true
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.40587695133149676,
+          0.051897032978393466,
+          0.06785009861932939
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.08379231827760736,
+            "crc8_arith": -0.0617641048251214,
+            "mulmod_peasant": -0.04315519829513337
+          }
+        },
+        "robust": false,
+        "se": 0.004024267057097989,
+        "se_replicate": 0.004024267057097989,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "flatten",
+        "B": "opaque",
+        "S": "junk",
+        "at_bound": true,
+        "auc": {
+          "cells": [
+            0.999998698018384,
+            1.0,
+            0.999814430353315,
+            0.9999221500742563
+          ],
+          "interaction": 0.00010641773932540399,
+          "se": 1.2611524891271808e-05,
+          "significant": true
+        },
+        "cells": [
+          0.9924309936436781,
+          1.0,
+          0.9699887931052689,
+          0.9756593113495443
+        ],
+        "configs": [
+          "junk",
+          "junk+flatten",
+          "junk+opaque",
+          "junk+opaque+flatten"
+        ],
+        "effect_A": 0.00756900635632185,
+        "effect_B": -0.022442200538409285,
+        "interaction": -0.0018984881120464037,
+        "kind": "pair",
+        "logit_interaction": -1.8154086581742468,
+        "logit_se": 0.31007699091517626,
+        "logit_significant": true,
+        "not_robust_because": [
+          "|I| <= 2 SE (seeds)",
+          "sign differs across programs",
+          "not significant with the same sign at standardised prevalence"
+        ],
+        "prev_std": {
+          "cells": [
+            0.9924309936436781,
+            1.0,
+            0.9855565904817217,
+            0.9912183829290201
+          ],
+          "interaction": -0.0019072139090234863,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.0034146279540077386,
+          "significant": false
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.15570719602977667,
+          0.051897032978393466,
+          0.021679046467438245
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 2,
+          "n_pos": 1,
+          "per_program": {
+            "bit_reverse8": 0.01662379465342756,
+            "crc8_arith": -0.007207816838378789,
+            "mulmod_peasant": -0.004589801319271558
+          }
+        },
+        "robust": false,
+        "se": 0.0038953151850768656,
+        "se_replicate": 0.0038953151850768656,
+        "significant": false,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encodexflatten",
+        "B": "opaque",
+        "S": "junk",
+        "at_bound": true,
+        "auc": {
+          "cells": [
+            0.999998698018384,
+            0.9936655080531797,
+            1.0,
+            0.999814430353315,
+            0.9952808267681684,
+            0.9947641777139165,
+            0.9999221500742563,
+            0.996087757778338
+          ],
+          "interaction": -0.00039815638989260105,
+          "se": 9.728368283956184e-05,
+          "significant": true
+        },
+        "cells": [
+          0.9924309936436781,
+          0.9414247327088586,
+          1.0,
+          0.9699887931052689,
+          0.9187252053387098,
+          0.8522216721905792,
+          0.9756593113495443,
+          0.8071683614458598
+        ],
+        "configs": [
+          "junk",
+          "junk+encode",
+          "junk+flatten",
+          "junk+opaque",
+          "junk+flatten+encode",
+          "junk+opaque+encode",
+          "junk+opaque+flatten",
+          "junk+opaque+flatten+encode"
+        ],
+        "interaction": -0.02045529526252421,
+        "kind": "three_way",
+        "logit_interaction": 1.8469208864038311,
+        "logit_se": 0.31252581519415273,
+        "logit_significant": true,
+        "not_robust_because": [
+          "sign flips on the logit scale"
+        ],
+        "prev_std": {
+          "cells": [
+            0.9924309936436781,
+            0.922585087274643,
+            1.0,
+            0.9855565904817217,
+            0.9370832829218516,
+            0.9574486773660403,
+            0.9912183829290201,
+            0.9338584528136614
+          ],
+          "interaction": -0.036181206290564094,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.006617018961286248,
+          "significant": true
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.40587695133149676,
+          0.15570719602977667,
+          0.051897032978393466,
+          0.20275229357798166,
+          0.06785009861932939,
+          0.021679046467438245,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.012201003092934926,
+            "crc8_arith": -0.026438523615862297,
+            "mulmod_peasant": -0.032332601856776555
+          }
+        },
+        "robust": false,
+        "se": 0.004663059336274197,
+        "se_replicate": 0.004663059336274197,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "permute",
+        "B": "encode+flatten+opaque",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.999998698018384,
+            0.999998698018384,
+            0.996087757778338,
+            0.9960877577783381
+          ],
+          "interaction": 1.1102230246251565e-16,
+          "se": 4.209703150206764e-05,
+          "significant": false
+        },
+        "cells": [
+          0.9924309936436781,
+          0.9924309936436781,
+          0.8071683614458598,
+          0.8071683614458598
+        ],
+        "configs": [
+          "junk",
+          "junk+permute",
+          "junk+opaque+flatten+encode",
+          "full"
+        ],
+        "interaction": 0.0,
+        "kind": "placebo",
+        "logit_interaction": 0.0,
+        "logit_se": 0.40298659750847526,
+        "logit_significant": false,
+        "not_robust_because": [
+          "placebo: the task's inputs do not change with this pass"
+        ],
+        "prev_std": {
+          "cells": [
+            0.9924309936436781,
+            0.9924309936436781,
+            0.9338584528136614,
+            0.9338584528136614
+          ],
+          "interaction": 0.0,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.007340202226892766,
+          "significant": false
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.32982917214191854,
+          0.029018760966392224,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 0,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": 0.0,
+            "crc8_arith": 0.0,
+            "mulmod_peasant": 0.0
+          }
+        },
+        "robust": false,
+        "se": 0.003319968004186045,
+        "se_replicate": 0.003319968004186045,
+        "significant": false,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "flatten",
+        "B": "opaque",
+        "S": "junk+encode",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.9936655080531797,
+            0.9952808267681684,
+            0.9947641777139165,
+            0.996087757778338
+          ],
+          "interaction": -0.00029173865056719706,
+          "se": 9.646276165829636e-05,
+          "significant": true
+        },
+        "cells": [
+          0.9414247327088586,
+          0.9187252053387098,
+          0.8522216721905792,
+          0.8071683614458598
+        ],
+        "configs": [
+          "junk+encode",
+          "junk+flatten+encode",
+          "junk+opaque+encode",
+          "junk+opaque+flatten+encode"
+        ],
+        "effect_A": -0.022699527370148798,
+        "effect_B": -0.08920306051827942,
+        "interaction": -0.022353783374570613,
+        "kind": "pair",
+        "logit_interaction": 0.03151222822958433,
+        "logit_se": 0.039046701112378464,
+        "logit_significant": false,
+        "not_robust_because": [
+          "sign differs across programs",
+          "sign flips on the logit scale"
+        ],
+        "prev_std": {
+          "cells": [
+            0.922585087274643,
+            0.9370832829218516,
+            0.9574486773660403,
+            0.9338584528136614
+          ],
+          "interaction": -0.03808842019958758,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.005667914596192382,
+          "significant": true
+        },
+        "prevalence": [
+          0.40587695133149676,
+          0.20275229357798166,
+          0.06785009861932939,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 2,
+          "n_pos": 1,
+          "per_program": {
+            "bit_reverse8": 0.004422791560492523,
+            "crc8_arith": -0.0336463404542412,
+            "mulmod_peasant": -0.036922403176048
+          }
+        },
+        "robust": false,
+        "se": 0.0025633263511545957,
+        "se_replicate": 0.0025633263511545957,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "opaque",
+        "S": "junk+flatten",
+        "at_bound": true,
+        "auc": {
+          "cells": [
+            1.0,
+            0.9952808267681684,
+            0.9999221500742563,
+            0.996087757778338
+          ],
+          "interaction": 0.0008847809359132652,
+          "se": 3.150338630911881e-05,
+          "significant": true
+        },
+        "cells": [
+          1.0,
+          0.9187252053387098,
+          0.9756593113495443,
+          0.8071683614458598
+        ],
+        "configs": [
+          "junk+flatten",
+          "junk+flatten+encode",
+          "junk+opaque+flatten",
+          "junk+opaque+flatten+encode"
+        ],
+        "effect_A": -0.08127479466129017,
+        "effect_B": -0.02434068865045569,
+        "interaction": -0.08721615524239434,
+        "kind": "pair",
+        "logit_interaction": 2.2223543802063137,
+        "logit_se": 0.08687169242170421,
+        "logit_significant": true,
+        "not_robust_because": [
+          "sign flips on the logit scale",
+          "not significant with the same sign at standardised prevalence"
+        ],
+        "prev_std": {
+          "cells": [
+            1.0,
+            0.9370832829218516,
+            0.9912183829290201,
+            0.9338584528136614
+          ],
+          "interaction": 0.005556786962789717,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.004899858227384869,
+          "significant": false
+        },
+        "prevalence": [
+          0.15570719602977667,
+          0.20275229357798166,
+          0.021679046467438245,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.0959933213705424,
+            "crc8_arith": -0.08820262844098381,
+            "mulmod_peasant": -0.07548780015190981
+          }
+        },
+        "robust": false,
+        "se": 0.002355715820460914,
+        "se_replicate": 0.002355715820460914,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "flatten",
+        "S": "junk+opaque",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.999814430353315,
+            0.9947641777139165,
+            0.9999221500742563,
+            0.996087757778338
+          ],
+          "interaction": 0.0012158603434802018,
+          "se": 7.7506086492221e-05,
+          "significant": true
+        },
+        "cells": [
+          0.9699887931052689,
+          0.8522216721905792,
+          0.9756593113495443,
+          0.8071683614458598
+        ],
+        "configs": [
+          "junk+opaque",
+          "junk+opaque+encode",
+          "junk+opaque+flatten",
+          "junk+opaque+flatten+encode"
+        ],
+        "effect_A": -0.11776712091468966,
+        "effect_B": 0.0056705182442754465,
+        "interaction": -0.05072382898899486,
+        "kind": "pair",
+        "logit_interaction": -0.5356689382407183,
+        "logit_se": 0.12287296402695073,
+        "logit_significant": true,
+        "not_robust_because": [],
+        "prev_std": {
+          "cells": [
+            0.9855565904817217,
+            0.9574486773660403,
+            0.9912183829290201,
+            0.9338584528136614
+          ],
+          "interaction": -0.029252016999677277,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.005455495540362916,
+          "significant": true
+        },
+        "prevalence": [
+          0.051897032978393466,
+          0.06785009861932939,
+          0.021679046467438245,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.06549948028476338,
+            "crc8_arith": -0.04786938622265802,
+            "mulmod_peasant": -0.06288984799602904
+          }
+        },
+        "robust": true,
+        "se": 0.0035596259545248783,
+        "se_replicate": 0.0035596259545248783,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      }
+    ],
+    "pi_ref": 0.32982917214191854,
+    "placebo": {
+      "pairs": [
+        {
+          "configs": [
+            "junk",
+            "junk+permute"
+          ],
+          "delta": 0.0,
+          "se": 0.0030264042484134343,
+          "z": 0.0
+        },
+        {
+          "configs": [
+            "junk+opaque+flatten+encode",
+            "full"
+          ],
+          "delta": 0.0,
+          "se": 0.0013649413445288366,
+          "z": 0.0
+        }
+      ],
+      "pass": "permute",
+      "rep_sd": 0.0
+    },
+    "prevalence": {
+      "full": 0.029018760966392224,
+      "full_extended": 0.03531484602420714,
+      "junk": 0.32982917214191854,
+      "junk+bogus": 0.7154811715481172,
+      "junk+bogus+noise": 0.7815378025273078,
+      "junk+encode": 0.40587695133149676,
+      "junk+flatten": 0.15570719602977667,
+      "junk+flatten+encode": 0.20275229357798166,
+      "junk+noise": 0.49654491609081935,
+      "junk+opaque": 0.051897032978393466,
+      "junk+opaque+encode": 0.06785009861932939,
+      "junk+opaque+flatten": 0.021679046467438245,
+      "junk+opaque+flatten+encode": 0.029018760966392224,
+      "junk+permute": 0.32982917214191854
+    },
+    "t3_cells": {
+      "full": {
+        "auc": 0.9960877577783381,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9963305223594433,
+            "f1": 0.7833707569439303,
+            "f1_test_optimal": 0.7954404674685311,
+            "recall": 0.8793103448275863
+          },
+          "crc8_arith": {
+            "auc": 0.9953505522047251,
+            "f1": 0.8058478864954769,
+            "f1_test_optimal": 0.8108546199555349,
+            "recall": 0.8992424242424243
+          },
+          "mulmod_peasant": {
+            "auc": 0.9966276102919415,
+            "f1": 0.829250959752467,
+            "f1_test_optimal": 0.8310230694104933,
+            "recall": 0.8915989159891599
+          }
+        },
+        "prevalence": 0.029018760966392224,
+        "thresholds": [
+          0.6520909422523208,
+          0.5983896918700118,
+          0.6185788035082579
+        ]
+      },
+      "full_extended": {
+        "auc": 0.9933582738065811,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9957152245583413,
+            "f1": 0.8149383685215117,
+            "f1_test_optimal": 0.8229148270446692,
+            "recall": 0.8635578583765113
+          },
+          "crc8_arith": {
+            "auc": 0.9905924751292018,
+            "f1": 0.7758514884730664,
+            "f1_test_optimal": 0.7814127733490239,
+            "recall": 0.8838596491228071
+          },
+          "fib_rec": {
+            "auc": 0.9943634946333274,
+            "f1": 0.458008658008658,
+            "f1_test_optimal": 0.5151515151515151,
+            "recall": 0.4444444444444444
+          },
+          "mulmod_peasant": {
+            "auc": 0.995065559331012,
+            "f1": 0.829052324676221,
+            "f1_test_optimal": 0.8306900804486914,
+            "recall": 0.8851261620185923
+          }
+        },
+        "prevalence": 0.03531484602420714,
+        "thresholds": [
+          0.6394948796632048,
+          0.6498489712894857,
+          0.5900190922082846
+        ]
+      },
+      "junk": {
+        "auc": 0.999998698018384,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          },
+          "crc8_arith": {
+            "auc": 1.0,
+            "f1": 0.9852816817247546,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          },
+          "mulmod_peasant": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          }
+        },
+        "prevalence": 0.32982917214191854,
+        "thresholds": [
+          0.582636185999062,
+          0.5077519093548588,
+          0.5670754089022941
+        ]
+      },
+      "junk+bogus": {
+        "auc": 0.996017276306234,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9994212962962963,
+            "f1": 0.9879108806374145,
+            "f1_test_optimal": 0.9951148984643693,
+            "recall": 0.9930555555555555
+          },
+          "crc8_arith": {
+            "auc": 0.9917545169870158,
+            "f1": 0.9557723054277586,
+            "f1_test_optimal": 0.9791485492164301,
+            "recall": 0.9917849141150112
+          },
+          "mulmod_peasant": {
+            "auc": 0.9991704183317315,
+            "f1": 0.9944085092208733,
+            "f1_test_optimal": 0.9952988582941571,
+            "recall": 0.9932975871313673
+          }
+        },
+        "prevalence": 0.7154811715481172,
+        "thresholds": [
+          0.49029887169211595,
+          0.4324051782721574,
+          0.43229761794208627
+        ]
+      },
+      "junk+bogus+noise": {
+        "auc": 0.9856982484233302,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9926257205326973,
+            "f1": 0.9771516938708219,
+            "f1_test_optimal": 0.9796802519104384,
+            "recall": 0.9840116279069768
+          },
+          "crc8_arith": {
+            "auc": 0.9768058398526952,
+            "f1": 0.9494232577695532,
+            "f1_test_optimal": 0.9614758926958688,
+            "recall": 0.9900550523885633
+          },
+          "fib_rec": {
+            "auc": 0.9784313725490196,
+            "f1": 0.788235294117647,
+            "f1_test_optimal": 0.8319838056680163,
+            "recall": 0.8541666666666666
+          },
+          "mulmod_peasant": {
+            "auc": 0.9970131675028856,
+            "f1": 0.988434291383714,
+            "f1_test_optimal": 0.9904344685903003,
+            "recall": 0.9865792759051185
+          }
+        },
+        "prevalence": 0.7815378025273078,
+        "thresholds": [
+          0.4720929689634474,
+          0.5037945939314991,
+          0.44879158595853036
+        ]
+      },
+      "junk+encode": {
+        "auc": 0.9936655080531797,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9950600528289771,
+            "f1": 0.9688453360451142,
+            "f1_test_optimal": 0.9783783783783783,
+            "recall": 0.9963369963369964
+          },
+          "crc8_arith": {
+            "auc": 0.9917071741178579,
+            "f1": 0.9316171470459791,
+            "f1_test_optimal": 0.9468378494787423,
+            "recall": 0.9810771470160117
+          },
+          "mulmod_peasant": {
+            "auc": 0.9935119364250368,
+            "f1": 0.939885807362901,
+            "f1_test_optimal": 0.9448318040051559,
+            "recall": 0.9931693989071038
+          }
+        },
+        "prevalence": 0.40587695133149676,
+        "thresholds": [
+          0.5538013831438526,
+          0.5440463817382304,
+          0.5172566578522964
+        ]
+      },
+      "junk+flatten": {
+        "auc": 1.0,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          },
+          "crc8_arith": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          },
+          "mulmod_peasant": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          }
+        },
+        "prevalence": 0.15570719602977667,
+        "thresholds": [
+          0.5986560249211699,
+          0.5900690936456373,
+          0.5806280195219373
+        ]
+      },
+      "junk+flatten+encode": {
+        "auc": 0.9952808267681684,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9952389001577643,
+            "f1": 0.9155468588532859,
+            "f1_test_optimal": 0.9269558682888716,
+            "recall": 0.9137931034482758
+          },
+          "crc8_arith": {
+            "auc": 0.9935547196359779,
+            "f1": 0.9249046027144289,
+            "f1_test_optimal": 0.9291743777792961,
+            "recall": 0.9285714285714285
+          },
+          "mulmod_peasant": {
+            "auc": 0.9962522467906788,
+            "f1": 0.9093285612236484,
+            "f1_test_optimal": 0.9373018884973345,
+            "recall": 0.903225806451613
+          }
+        },
+        "prevalence": 0.20275229357798166,
+        "thresholds": [
+          0.6039282346986714,
+          0.623407814304135,
+          0.6143519525758477
+        ]
+      },
+      "junk+noise": {
+        "auc": 0.9924359074312296,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9994957264957264,
+            "f1": 0.9933663366336635,
+            "f1_test_optimal": 0.9966708229426434,
+            "recall": 0.9966666666666667
+          },
+          "crc8_arith": {
+            "auc": 0.9873345525977104,
+            "f1": 0.9331788668699516,
+            "f1_test_optimal": 0.9623791457890535,
+            "recall": 0.9961389961389963
+          },
+          "fib_rec": {
+            "auc": 0.9963235294117648,
+            "f1": 0.7680151946818613,
+            "f1_test_optimal": 0.9411764705882352,
+            "recall": 0.625
+          },
+          "mulmod_peasant": {
+            "auc": 0.9994866814650388,
+            "f1": 0.9908367870734168,
+            "f1_test_optimal": 0.9920690725078293,
+            "recall": 0.9938725490196078
+          }
+        },
+        "prevalence": 0.49654491609081935,
+        "thresholds": [
+          0.6092765317607687,
+          0.6907902442788307,
+          0.6410267981385833
+        ]
+      },
+      "junk+opaque": {
+        "auc": 0.999814430353315,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9998282144716294,
+            "f1": 0.9471934248077593,
+            "f1_test_optimal": 0.9764309764309763,
+            "recall": 0.9
+          },
+          "crc8_arith": {
+            "auc": 0.9998354560115024,
+            "f1": 0.9616354107851652,
+            "f1_test_optimal": 0.9792752187367753,
+            "recall": 0.9908854166666666
+          },
+          "mulmod_peasant": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          }
+        },
+        "prevalence": 0.051897032978393466,
+        "thresholds": [
+          0.6621700034664527,
+          0.5930661603232279,
+          0.7196542045716243
+        ]
+      },
+      "junk+opaque+encode": {
+        "auc": 0.9947641777139165,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9919912836411017,
+            "f1": 0.8322464425752661,
+            "f1_test_optimal": 0.8388157746618395,
+            "recall": 0.9277777777777777
+          },
+          "crc8_arith": {
+            "auc": 0.9945630795322199,
+            "f1": 0.8462067712812683,
+            "f1_test_optimal": 0.8566084312983726,
+            "recall": 0.9717125382262997
+          },
+          "mulmod_peasant": {
+            "auc": 0.9967583734119391,
+            "f1": 0.8967306090677676,
+            "f1_test_optimal": 0.9021017922206184,
+            "recall": 0.9549180327868853
+          }
+        },
+        "prevalence": 0.06785009861932939,
+        "thresholds": [
+          0.5251890896319596,
+          0.5414511147797023,
+          0.535109631662096
+        ]
+      },
+      "junk+opaque+flatten": {
+        "auc": 0.9999221500742563,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9999366420274551,
+            "f1": 0.9638172194611868,
+            "f1_test_optimal": 0.977984977984978,
+            "recall": 0.9333333333333332
+          },
+          "crc8_arith": {
+            "auc": 0.999867256109202,
+            "f1": 0.9691459122220318,
+            "f1_test_optimal": 0.9795207678524585,
+            "recall": 1.0
+          },
+          "mulmod_peasant": {
+            "auc": 0.9999977951665642,
+            "f1": 0.9954101986807284,
+            "f1_test_optimal": 0.997709049255441,
+            "recall": 0.9908675799086758
+          }
+        },
+        "prevalence": 0.021679046467438245,
+        "thresholds": [
+          0.6416160586389985,
+          0.5909539186956722,
+          0.6746129715931156
+        ]
+      },
+      "junk+opaque+flatten+encode": {
+        "auc": 0.996087757778338,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9963305223594433,
+            "f1": 0.7833707569439303,
+            "f1_test_optimal": 0.7954404674685311,
+            "recall": 0.8793103448275863
+          },
+          "crc8_arith": {
+            "auc": 0.9953505522047251,
+            "f1": 0.8058478864954769,
+            "f1_test_optimal": 0.8108546199555349,
+            "recall": 0.8992424242424243
+          },
+          "mulmod_peasant": {
+            "auc": 0.9966276102919415,
+            "f1": 0.829250959752467,
+            "f1_test_optimal": 0.8310230694104933,
+            "recall": 0.8915989159891599
+          }
+        },
+        "prevalence": 0.029018760966392224,
+        "thresholds": [
+          0.6520909422523208,
+          0.5983896918700118,
+          0.6185788035082579
+        ]
+      },
+      "junk+permute": {
+        "auc": 0.999998698018384,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          },
+          "crc8_arith": {
+            "auc": 1.0,
+            "f1": 0.9852816817247546,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          },
+          "mulmod_peasant": {
+            "auc": 1.0,
+            "f1": 1.0,
+            "f1_test_optimal": 1.0,
+            "recall": 1.0
+          }
+        },
+        "prevalence": 0.32982917214191854,
+        "thresholds": [
+          0.5826361859990621,
+          0.5077519093548587,
+          0.5670754089022941
+        ]
+      }
+    }
+  },
+  "t3/transformer": {
+    "chain": [
+      {
+        "config": "junk",
+        "logit_marginal": null,
+        "marginal": null,
+        "score": 0.7746129283451738,
+        "se": 0.006901282199485022
+      },
+      {
+        "config": "junk+opaque",
+        "logit_marginal": 0.5667115917239938,
+        "marginal": 0.08368880649453303,
+        "score": 0.8583017348397068,
+        "se": 0.017430930493457363
+      },
+      {
+        "config": "junk+opaque+flatten",
+        "logit_marginal": -0.8896681812768792,
+        "marginal": -0.14497680477429398,
+        "score": 0.7133249300654129,
+        "se": 0.011494604682773156
+      },
+      {
+        "config": "junk+opaque+flatten+encode",
+        "logit_marginal": 1.3175765092520781,
+        "marginal": 0.18951313024917704,
+        "score": 0.9028380603145899,
+        "se": 0.002236516592268962
+      },
+      {
+        "config": "full",
+        "logit_marginal": -0.8998964033578216,
+        "marginal": -0.11211857720036345,
+        "score": 0.7907194831142265,
+        "se": 0.023720299700094493
+      }
+    ],
+    "configs": [
+      "full",
+      "full_extended",
+      "junk",
+      "junk+bogus",
+      "junk+bogus+noise",
+      "junk+encode",
+      "junk+flatten",
+      "junk+flatten+encode",
+      "junk+noise",
+      "junk+opaque",
+      "junk+opaque+encode",
+      "junk+opaque+flatten",
+      "junk+opaque+flatten+encode",
+      "junk+permute"
+    ],
+    "excluded": {},
+    "full_additivity": {
+      "additive_prediction": 0.8139473811894263,
+      "anchor": "junk",
+      "at_bound": false,
+      "auc": {
+        "cells": [
+          0.9960775614045296,
+          0.8411507689510236,
+          0.9857149896617302,
+          0.9951303715462,
+          0.9362406582819052,
+          0.900866468765461
+        ],
+        "interaction": -0.05955982073994637,
+        "se": 0.04271222820014199,
+        "significant": false
+      },
+      "deviation": -0.023227898075199982,
+      "effects": {
+        "encode": -0.029739056035019695,
+        "flatten": -0.02927379373968575,
+        "opaque": 0.08368880649453303,
+        "permute": 0.014658496124424936
+      },
+      "logit_additive_prediction": 0.8268587252061482,
+      "logit_deviation": -0.23425824281695085,
+      "logit_effects": {
+        "encode": -0.1630873508063313,
+        "flatten": -0.1606376060119621,
+        "opaque": 0.5667115917239938,
+        "permute": 0.08599512425262179
+      },
+      "logit_se": 0.2983680813513936,
+      "not_robust_because": [
+        "|I| <= 2 SE (seeds)",
+        "sign differs across programs",
+        "not significant with the same sign at standardised prevalence"
+      ],
+      "prev_std": {
+        "cells": [
+          0.9061407732985304,
+          0.682098933628477,
+          0.7725330844377015,
+          0.9519790898355188,
+          0.7892714244695987,
+          0.7746129283451738
+        ],
+        "interaction": 0.034097025962755656,
+        "pi_ref": 0.32982917214191854,
+        "se": 0.040912919001817497,
+        "significant": false
+      },
+      "programs": {
+        "consistent": false,
+        "n": 3,
+        "n_neg": 2,
+        "n_pos": 1,
+        "per_program": {
+          "bit_reverse8": -0.16668850152648762,
+          "crc8_arith": 0.3425898502738627,
+          "mulmod_peasant": -0.4678682734477819
+        }
+      },
+      "robust": false,
+      "s_anchor": 0.7746129283451738,
+      "s_full": 0.7907194831142265,
+      "se": 0.05012599595137283,
+      "se_replicate": 0.21153974571513204
+    },
+    "interactions": [
+      {
+        "A": "bogus",
+        "B": "noise",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.900866468765461,
+            0.9582346570857063,
+            0.9633080601359166,
+            0.97440958844486
+          ],
+          "interaction": -0.046266660011301974,
+          "se": 0.015322568199243342,
+          "significant": true
+        },
+        "cells": [
+          0.7746129283451738,
+          0.9347174133553162,
+          0.8834352222085341,
+          0.9531336703667262
+        ],
+        "configs": [
+          "junk",
+          "junk+bogus",
+          "junk+noise",
+          "junk+bogus+noise"
+        ],
+        "effect_A": 0.1601044850101424,
+        "effect_B": 0.10882229386336029,
+        "interaction": -0.09040603685195026,
+        "kind": "pair",
+        "logit_interaction": -0.43988986487167847,
+        "logit_se": 0.16086227902538125,
+        "logit_significant": true,
+        "not_robust_because": [
+          "|I| <= 2 SE at the placebo-calibrated replicate SD",
+          "not significant with the same sign at standardised prevalence"
+        ],
+        "prev_std": {
+          "cells": [
+            0.7746129283451738,
+            0.7657731895727165,
+            0.8387797346168515,
+            0.7764233551978275
+          ],
+          "interaction": -0.05351664064656669,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.028156610928326685,
+          "significant": false
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.7154811715481172,
+          0.49654491609081935,
+          0.7815378025273078
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.10698998890637912,
+            "crc8_arith": -0.05831602055996432,
+            "mulmod_peasant": -0.14723593180065442
+          }
+        },
+        "robust": false,
+        "se": 0.01154368481911054,
+        "se_replicate": 0.1130727503073293,
+        "significant": true,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "flatten",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.900866468765461,
+            0.8411507689510236,
+            0.9857149896617302,
+            0.9977129317691492
+          ],
+          "interaction": 0.07171364192185636,
+          "se": 0.016578234744488288,
+          "significant": true
+        },
+        "cells": [
+          0.7746129283451738,
+          0.7448738723101541,
+          0.7453391346054881,
+          0.9625922000005337
+        ],
+        "configs": [
+          "junk",
+          "junk+encode",
+          "junk+flatten",
+          "junk+flatten+encode"
+        ],
+        "effect_A": -0.029739056035019695,
+        "effect_B": -0.02927379373968575,
+        "interaction": 0.24699212143006533,
+        "kind": "pair",
+        "logit_interaction": 2.3369313571156125,
+        "logit_se": 0.4089394071236035,
+        "logit_significant": true,
+        "not_robust_because": [
+          "sign differs across programs"
+        ],
+        "prev_std": {
+          "cells": [
+            0.7746129283451738,
+            0.682098933628477,
+            0.7725330844377015,
+            0.969359383380326
+          ],
+          "interaction": 0.28934029365932135,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.02329390472234247,
+          "significant": true
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.40587695133149676,
+          0.15570719602977667,
+          0.20275229357798166
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 1,
+          "n_pos": 2,
+          "per_program": {
+            "bit_reverse8": 0.10596262439266124,
+            "crc8_arith": 0.5221740185909416,
+            "mulmod_peasant": -0.0035228983023639637
+          }
+        },
+        "robust": false,
+        "se": 0.03777428938791041,
+        "se_replicate": 0.1130727503073293,
+        "significant": true,
+        "significant_replicate": true,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "opaque",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.900866468765461,
+            0.8411507689510236,
+            0.9951303715462,
+            0.9955445875857453
+          ],
+          "interaction": 0.06012991585398264,
+          "se": 0.01420017467196048,
+          "significant": true
+        },
+        "cells": [
+          0.7746129283451738,
+          0.7448738723101541,
+          0.8583017348397068,
+          0.8816096310953864
+        ],
+        "configs": [
+          "junk",
+          "junk+encode",
+          "junk+opaque",
+          "junk+opaque+encode"
+        ],
+        "effect_A": -0.029739056035019695,
+        "effect_B": 0.08368880649453303,
+        "interaction": 0.05304695229069922,
+        "kind": "pair",
+        "logit_interaction": 0.36959353188071,
+        "logit_se": 0.21977897364838175,
+        "logit_significant": false,
+        "not_robust_because": [
+          "|I| <= 2 SE at the placebo-calibrated replicate SD",
+          "sign differs across programs"
+        ],
+        "prev_std": {
+          "cells": [
+            0.7746129283451738,
+            0.682098933628477,
+            0.9519790898355188,
+            0.9609458101007814
+          ],
+          "interaction": 0.10148071498195943,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.013779705873732282,
+          "significant": true
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.40587695133149676,
+          0.051897032978393466,
+          0.06785009861932939
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 1,
+          "n_pos": 2,
+          "per_program": {
+            "bit_reverse8": 0.07856320883148049,
+            "crc8_arith": 0.07775665831167522,
+            "mulmod_peasant": -0.03001038719565896
+          }
+        },
+        "robust": false,
+        "se": 0.025356251834317996,
+        "se_replicate": 0.1130727503073293,
+        "significant": true,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "flatten",
+        "B": "opaque",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.900866468765461,
+            0.9857149896617302,
+            0.9951303715462,
+            0.9969953914954349
+          ],
+          "interaction": -0.08298350094703433,
+          "se": 0.01636332569062393,
+          "significant": true
+        },
+        "cells": [
+          0.7746129283451738,
+          0.7453391346054881,
+          0.8583017348397068,
+          0.7133249300654129
+        ],
+        "configs": [
+          "junk",
+          "junk+flatten",
+          "junk+opaque",
+          "junk+opaque+flatten"
+        ],
+        "effect_A": -0.02927379373968575,
+        "effect_B": 0.08368880649453303,
+        "interaction": -0.11570301103460823,
+        "kind": "pair",
+        "logit_interaction": -0.7290305752649171,
+        "logit_se": 0.24197267409029416,
+        "logit_significant": true,
+        "not_robust_because": [
+          "|I| <= 2 SE at the placebo-calibrated replicate SD",
+          "sign differs across programs"
+        ],
+        "prev_std": {
+          "cells": [
+            0.7746129283451738,
+            0.7725330844377015,
+            0.9519790898355188,
+            0.7540159320039548
+          ],
+          "interaction": -0.19588331392409175,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.024728330484198528,
+          "significant": true
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.15570719602977667,
+          0.051897032978393466,
+          0.021679046467438245
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 2,
+          "n_pos": 1,
+          "per_program": {
+            "bit_reverse8": 0.010436087835130392,
+            "crc8_arith": -0.15974067558729882,
+            "mulmod_peasant": -0.20805422170703025
+          }
+        },
+        "robust": false,
+        "se": 0.04102240527170928,
+        "se_replicate": 0.1130727503073293,
+        "significant": true,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encodexflatten",
+        "B": "opaque",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.900866468765461,
+            0.8411507689510236,
+            0.9857149896617302,
+            0.9951303715462,
+            0.9977129317691492,
+            0.9955445875857453,
+            0.9969953914954349,
+            0.9988583967475049
+          ],
+          "interaction": -0.0702648527093317,
+          "se": 0.016638402463384855,
+          "significant": true
+        },
+        "cells": [
+          0.7746129283451738,
+          0.7448738723101541,
+          0.7453391346054881,
+          0.8583017348397068,
+          0.9625922000005337,
+          0.8816096310953864,
+          0.7133249300654129,
+          0.9028380603145899
+        ],
+        "configs": [
+          "junk",
+          "junk+encode",
+          "junk+flatten",
+          "junk+opaque",
+          "junk+flatten+encode",
+          "junk+opaque+encode",
+          "junk+opaque+flatten",
+          "junk+opaque+flatten+encode"
+        ],
+        "interaction": -0.08078688743656781,
+        "kind": "three_way",
+        "logit_interaction": -1.2258610289379133,
+        "logit_se": 0.46641267864758656,
+        "logit_significant": true,
+        "not_robust_because": [
+          "|I| <= 2 SE (seeds)"
+        ],
+        "prev_std": {
+          "cells": [
+            0.7746129283451738,
+            0.682098933628477,
+            0.7725330844377015,
+            0.9519790898355188,
+            0.969359383380326,
+            0.9609458101007814,
+            0.7540159320039548,
+            0.9567735390736393
+          ],
+          "interaction": -0.09554940685489943,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.030100877314115676,
+          "significant": true
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.40587695133149676,
+          0.15570719602977667,
+          0.051897032978393466,
+          0.20275229357798166,
+          0.06785009861932939,
+          0.021679046467438245,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.23340702680991476,
+            "crc8_arith": -0.006969012850926992,
+            "mulmod_peasant": -0.02451807858038435
+          }
+        },
+        "robust": false,
+        "se": 0.046375097953057214,
+        "se_replicate": 0.15990901701945165,
+        "significant": false,
+        "significant_replicate": false,
+        "signs": [
+          -1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "permute",
+        "B": "encode+flatten+opaque",
+        "S": "junk",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.900866468765461,
+            0.9362406582819052,
+            0.9988583967475049,
+            0.9960775614045296
+          ],
+          "interaction": -0.03815502485941946,
+          "se": 0.014408063729355495,
+          "significant": true
+        },
+        "cells": [
+          0.7746129283451738,
+          0.7892714244695987,
+          0.9028380603145899,
+          0.7907194831142265
+        ],
+        "configs": [
+          "junk",
+          "junk+permute",
+          "junk+opaque+flatten+encode",
+          "full"
+        ],
+        "interaction": -0.12677707332478838,
+        "kind": "placebo",
+        "logit_interaction": -0.9858915276104434,
+        "logit_se": 0.15200009017570945,
+        "logit_significant": true,
+        "not_robust_because": [
+          "placebo: the task's inputs do not change with this pass"
+        ],
+        "prev_std": {
+          "cells": [
+            0.7746129283451738,
+            0.7892714244695987,
+            0.9567735390736393,
+            0.9061407732985304
+          ],
+          "interaction": -0.06529126189953383,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.03082510276757025,
+          "significant": true
+        },
+        "prevalence": [
+          0.32982917214191854,
+          0.32982917214191854,
+          0.029018760966392224,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.12824339577584498,
+            "crc8_arith": -0.09063113819052848,
+            "mulmod_peasant": -0.2017626876623443
+          }
+        },
+        "robust": false,
+        "se": 0.024996496237829135,
+        "se_replicate": 0.1130727503073293,
+        "significant": true,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "flatten",
+        "B": "opaque",
+        "S": "junk+encode",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.8411507689510236,
+            0.9977129317691492,
+            0.9955445875857453,
+            0.9988583967475049
+          ],
+          "interaction": -0.15324835365636602,
+          "se": 0.003012973427718531,
+          "significant": true
+        },
+        "cells": [
+          0.7448738723101541,
+          0.9625922000005337,
+          0.8816096310953864,
+          0.9028380603145899
+        ],
+        "configs": [
+          "junk+encode",
+          "junk+flatten+encode",
+          "junk+opaque+encode",
+          "junk+opaque+flatten+encode"
+        ],
+        "effect_A": 0.21771832769037958,
+        "effect_B": 0.13673575878523225,
+        "interaction": -0.19648989847117604,
+        "kind": "pair",
+        "logit_interaction": -1.9548916042028304,
+        "logit_se": 0.39873551609658386,
+        "logit_significant": true,
+        "not_robust_because": [
+          "|I| <= 2 SE at the placebo-calibrated replicate SD"
+        ],
+        "prev_std": {
+          "cells": [
+            0.682098933628477,
+            0.969359383380326,
+            0.9609458101007814,
+            0.9567735390736393
+          ],
+          "interaction": -0.2914327207789912,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.017163114127211925,
+          "significant": true
+        },
+        "prevalence": [
+          0.40587695133149676,
+          0.20275229357798166,
+          0.06785009861932939,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": true,
+          "n": 3,
+          "n_neg": 3,
+          "n_pos": 0,
+          "per_program": {
+            "bit_reverse8": -0.22297093897478415,
+            "crc8_arith": -0.16670968843822598,
+            "mulmod_peasant": -0.2325723002874147
+          }
+        },
+        "robust": false,
+        "se": 0.021628961507184994,
+        "se_replicate": 0.1130727503073293,
+        "significant": true,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "opaque",
+        "S": "junk+flatten",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.9857149896617302,
+            0.9977129317691492,
+            0.9969953914954349,
+            0.9988583967475049
+          ],
+          "interaction": -0.010134936855349053,
+          "se": 0.008671301852627622,
+          "significant": false
+        },
+        "cells": [
+          0.7453391346054881,
+          0.9625922000005337,
+          0.7133249300654129,
+          0.9028380603145899
+        ],
+        "configs": [
+          "junk+flatten",
+          "junk+flatten+encode",
+          "junk+opaque+flatten",
+          "junk+opaque+flatten+encode"
+        ],
+        "effect_A": 0.21725306539504563,
+        "effect_B": -0.0320142045400752,
+        "interaction": -0.02773993514586859,
+        "kind": "pair",
+        "logit_interaction": -0.8562674970572033,
+        "logit_se": 0.41138545130483256,
+        "logit_significant": true,
+        "not_robust_because": [
+          "|I| <= 2 SE (seeds)",
+          "sign differs across programs",
+          "not significant with the same sign at standardised prevalence"
+        ],
+        "prev_std": {
+          "cells": [
+            0.7725330844377015,
+            0.969359383380326,
+            0.7540159320039548,
+            0.9567735390736393
+          ],
+          "interaction": 0.005931308127059998,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.026761586670316688,
+          "significant": false
+        },
+        "prevalence": [
+          0.15570719602977667,
+          0.20275229357798166,
+          0.021679046467438245,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 2,
+          "n_pos": 1,
+          "per_program": {
+            "bit_reverse8": -0.15484381797843405,
+            "crc8_arith": 0.07078764546074812,
+            "mulmod_peasant": -0.05452846577604342
+          }
+        },
+        "robust": false,
+        "se": 0.03882924417330701,
+        "se_replicate": 0.1130727503073293,
+        "significant": false,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      },
+      {
+        "A": "encode",
+        "B": "flatten",
+        "S": "junk+opaque",
+        "at_bound": false,
+        "auc": {
+          "cells": [
+            0.9951303715462,
+            0.9955445875857453,
+            0.9969953914954349,
+            0.9988583967475049
+          ],
+          "interaction": 0.0014487892125246704,
+          "se": 0.0014137076395820132,
+          "significant": false
+        },
+        "cells": [
+          0.8583017348397068,
+          0.8816096310953864,
+          0.7133249300654129,
+          0.9028380603145899
+        ],
+        "configs": [
+          "junk+opaque",
+          "junk+opaque+encode",
+          "junk+opaque+flatten",
+          "junk+opaque+flatten+encode"
+        ],
+        "effect_A": 0.023307896255679528,
+        "effect_B": -0.14497680477429398,
+        "interaction": 0.16620523399349751,
+        "kind": "pair",
+        "logit_interaction": 1.1110703281776995,
+        "logit_se": 0.22429745452102776,
+        "logit_significant": true,
+        "not_robust_because": [
+          "|I| <= 2 SE at the placebo-calibrated replicate SD",
+          "sign differs across programs"
+        ],
+        "prev_std": {
+          "cells": [
+            0.9519790898355188,
+            0.9609458101007814,
+            0.7540159320039548,
+            0.9567735390736393
+          ],
+          "interaction": 0.1937908868044219,
+          "pi_ref": 0.32982917214191854,
+          "se": 0.019064543473838413,
+          "significant": true
+        },
+        "prevalence": [
+          0.051897032978393466,
+          0.06785009861932939,
+          0.021679046467438245,
+          0.029018760966392224
+        ],
+        "programs": {
+          "consistent": false,
+          "n": 3,
+          "n_neg": 2,
+          "n_pos": 1,
+          "per_program": {
+            "bit_reverse8": -0.1274444024172533,
+            "crc8_arith": 0.5152050057400146,
+            "mulmod_peasant": -0.028040976882748314
+          }
+        },
+        "robust": false,
+        "se": 0.026902653612497975,
+        "se_replicate": 0.1130727503073293,
+        "significant": true,
+        "significant_replicate": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ]
+      }
+    ],
+    "pi_ref": 0.32982917214191854,
+    "placebo": {
+      "pairs": [
+        {
+          "configs": [
+            "junk",
+            "junk+permute"
+          ],
+          "delta": 0.014658496124424936,
+          "se": 0.00756109779317851,
+          "z": 1.9386729976762864
+        },
+        {
+          "configs": [
+            "junk+opaque+flatten+encode",
+            "full"
+          ],
+          "delta": -0.11211857720036345,
+          "se": 0.023825503653224146,
+          "z": -4.705821913871323
+        }
+      ],
+      "pass": "permute",
+      "rep_sd": 0.05653637515366465
+    },
+    "prevalence": {
+      "full": 0.029018760966392224,
+      "full_extended": 0.03531484602420714,
+      "junk": 0.32982917214191854,
+      "junk+bogus": 0.7154811715481172,
+      "junk+bogus+noise": 0.7815378025273078,
+      "junk+encode": 0.40587695133149676,
+      "junk+flatten": 0.15570719602977667,
+      "junk+flatten+encode": 0.20275229357798166,
+      "junk+noise": 0.49654491609081935,
+      "junk+opaque": 0.051897032978393466,
+      "junk+opaque+encode": 0.06785009861932939,
+      "junk+opaque+flatten": 0.021679046467438245,
+      "junk+opaque+flatten+encode": 0.029018760966392224,
+      "junk+permute": 0.32982917214191854
+    },
+    "t3_cells": {
+      "full": {
+        "auc": 0.9960775614045296,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9952847259855048,
+            "f1": 0.7562054182090332,
+            "f1_test_optimal": 0.7778665191975694,
+            "recall": 0.8448275862068965
+          },
+          "crc8_arith": {
+            "auc": 0.9947210206235274,
+            "f1": 0.7645998245772766,
+            "f1_test_optimal": 0.7935455093988307,
+            "recall": 0.828030303030303
+          },
+          "mulmod_peasant": {
+            "auc": 0.9981916998886428,
+            "f1": 0.8700841906667224,
+            "f1_test_optimal": 0.8866217095812075,
+            "recall": 0.8794037940379403
+          }
+        },
+        "prevalence": 0.029018760966392224,
+        "thresholds": [
+          0.8892899004048577,
+          0.23777995583601297,
+          0.9213109662135442
+        ]
+      },
+      "full_extended": {
+        "auc": 0.9970278610866177,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9984675563594746,
+            "f1": 0.8935185811763824,
+            "f1_test_optimal": 0.9008558481738852,
+            "recall": 0.9231433506044905
+          },
+          "crc8_arith": {
+            "auc": 0.9948863685330896,
+            "f1": 0.8254862905214994,
+            "f1_test_optimal": 0.8301040513962015,
+            "recall": 0.896842105263158
+          },
+          "fib_rec": {
+            "auc": 0.9994603345925527,
+            "f1": 0.7643467643467643,
+            "f1_test_optimal": 0.8554112554112554,
+            "recall": 0.8333333333333334
+          },
+          "mulmod_peasant": {
+            "auc": 0.998795426112462,
+            "f1": 0.9140751532743102,
+            "f1_test_optimal": 0.9183056444323147,
+            "recall": 0.9316069057104913
+          }
+        },
+        "prevalence": 0.03531484602420714,
+        "thresholds": [
+          0.7242938643088564,
+          0.6228620640683437,
+          0.6007161716591906
+        ]
+      },
+      "junk": {
+        "auc": 0.900866468765461,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9576410256410256,
+            "f1": 0.8094749201175183,
+            "f1_test_optimal": 0.8366894154479239,
+            "recall": 0.8633333333333333
+          },
+          "crc8_arith": {
+            "auc": 0.9345257675438597,
+            "f1": 0.7924545924252708,
+            "f1_test_optimal": 0.8031403287243094,
+            "recall": 0.96875
+          },
+          "mulmod_peasant": {
+            "auc": 0.827905574222452,
+            "f1": 0.7032172885831423,
+            "f1_test_optimal": 0.7387954190558114,
+            "recall": 0.6438356164383562
+          }
+        },
+        "prevalence": 0.32982917214191854,
+        "thresholds": [
+          0.24772654717283635,
+          0.31896488774906506,
+          0.4649759507638977
+        ]
+      },
+      "junk+bogus": {
+        "auc": 0.9582346570857063,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9903952991452992,
+            "f1": 0.9654831245740336,
+            "f1_test_optimal": 0.9709423329099159,
+            "recall": 0.9715277777777778
+          },
+          "crc8_arith": {
+            "auc": 0.9385142093471167,
+            "f1": 0.9269743794759181,
+            "f1_test_optimal": 0.9332039915754339,
+            "recall": 0.9761015683345781
+          },
+          "mulmod_peasant": {
+            "auc": 0.9513927529633938,
+            "f1": 0.9297230709745344,
+            "f1_test_optimal": 0.9394501380157965,
+            "recall": 0.9798927613941019
+          }
+        },
+        "prevalence": 0.7154811715481172,
+        "thresholds": [
+          0.2611659044693959,
+          0.4339888960123062,
+          0.45011655958061214
+        ]
+      },
+      "junk+bogus+noise": {
+        "auc": 0.97440958844486,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.990623136553369,
+            "f1": 0.9695255812774776,
+            "f1_test_optimal": 0.9756916601207916,
+            "recall": 0.9781976744186046
+          },
+          "crc8_arith": {
+            "auc": 0.963548402172186,
+            "f1": 0.944617603124538,
+            "f1_test_optimal": 0.9532952023215172,
+            "recall": 0.9834842834310069
+          },
+          "fib_rec": {
+            "auc": 0.9982843137254903,
+            "f1": 0.9475806451612904,
+            "f1_test_optimal": 0.9791463017269469,
+            "recall": 0.9375
+          },
+          "mulmod_peasant": {
+            "auc": 0.977159446917768,
+            "f1": 0.9581171668353758,
+            "f1_test_optimal": 0.9594889295005443,
+            "recall": 0.9709737827715356
+          }
+        },
+        "prevalence": 0.7815378025273078,
+        "thresholds": [
+          0.1985977620172959,
+          0.11496388564507166,
+          0.18409516951069235
+        ]
+      },
+      "junk+encode": {
+        "auc": 0.8411507689510236,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.8476059133429651,
+            "f1": 0.7561739078783333,
+            "f1_test_optimal": 0.7739034102226019,
+            "recall": 0.9853479853479854
+          },
+          "crc8_arith": {
+            "auc": 0.8145049371862033,
+            "f1": 0.745022488247841,
+            "f1_test_optimal": 0.754037289938764,
+            "recall": 0.9832605531295489
+          },
+          "mulmod_peasant": {
+            "auc": 0.8363355739316859,
+            "f1": 0.7356267762731932,
+            "f1_test_optimal": 0.7423686604308322,
+            "recall": 0.8756830601092896
+          }
+        },
+        "prevalence": 0.40587695133149676,
+        "thresholds": [
+          0.1957570168903514,
+          0.17058302800869568,
+          0.2091889608312737
+        ]
+      },
+      "junk+flatten": {
+        "auc": 0.9857149896617302,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9931145431145431,
+            "f1": 0.9188234393059559,
+            "f1_test_optimal": 0.930584573259008,
+            "recall": 0.9700000000000001
+          },
+          "crc8_arith": {
+            "auc": 0.9701331895342312,
+            "f1": 0.4736121492580791,
+            "f1_test_optimal": 0.8495850687059535,
+            "recall": 0.3424479166666667
+          },
+          "mulmod_peasant": {
+            "auc": 0.9975515765110963,
+            "f1": 0.9520077955138704,
+            "f1_test_optimal": 0.9577322249907523,
+            "recall": 0.9863013698630136
+          }
+        },
+        "prevalence": 0.15570719602977667,
+        "thresholds": [
+          0.9529001712799072,
+          0.9130820379488997,
+          0.8955877204736074
+        ]
+      },
+      "junk+flatten+encode": {
+        "auc": 0.9977129317691492,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9985463150777553,
+            "f1": 0.9714850514594321,
+            "f1_test_optimal": 0.9766256063782102,
+            "recall": 0.9827586206896551
+          },
+          "crc8_arith": {
+            "auc": 0.9984090105322084,
+            "f1": 0.9483540636715909,
+            "f1_test_optimal": 0.9799460025340565,
+            "recall": 0.9206349206349206
+          },
+          "mulmod_peasant": {
+            "auc": 0.9977532093211235,
+            "f1": 0.9808943849015573,
+            "f1_test_optimal": 0.9822013264475427,
+            "recall": 1.0
+          }
+        },
+        "prevalence": 0.20275229357798166,
+        "thresholds": [
+          0.8336718678879801,
+          0.892472783602508,
+          0.9012535299573626
+        ]
+      },
+      "junk+noise": {
+        "auc": 0.9633080601359166,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9841623931623932,
+            "f1": 0.9205073657273415,
+            "f1_test_optimal": 0.9323543283060717,
+            "recall": 0.9500000000000001
+          },
+          "crc8_arith": {
+            "auc": 0.941081081081081,
+            "f1": 0.8684138366338551,
+            "f1_test_optimal": 0.8788614303789629,
+            "recall": 0.8738738738738739
+          },
+          "fib_rec": {
+            "auc": 0.9808823529411765,
+            "f1": 0.967741935483871,
+            "f1_test_optimal": 0.978494623655914,
+            "recall": 0.9375
+          },
+          "mulmod_peasant": {
+            "auc": 0.9741860895301517,
+            "f1": 0.8788473162446381,
+            "f1_test_optimal": 0.9125365918741658,
+            "recall": 0.8186274509803922
+          }
+        },
+        "prevalence": 0.49654491609081935,
+        "thresholds": [
+          0.38922090018492433,
+          0.585945655756137,
+          0.6102785958963282
+        ]
+      },
+      "junk+opaque": {
+        "auc": 0.9951303715462,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9978830470241195,
+            "f1": 0.8686886245360412,
+            "f1_test_optimal": 0.8948277579665024,
+            "recall": 0.9433333333333334
+          },
+          "crc8_arith": {
+            "auc": 0.9904892360301547,
+            "f1": 0.813996695486081,
+            "f1_test_optimal": 0.825410605190639,
+            "recall": 0.921875
+          },
+          "mulmod_peasant": {
+            "auc": 0.9987412468669598,
+            "f1": 0.9400844067842087,
+            "f1_test_optimal": 0.9477563680339012,
+            "recall": 0.9452054794520547
+          }
+        },
+        "prevalence": 0.051897032978393466,
+        "thresholds": [
+          0.5966637768189814,
+          0.839789997993244,
+          0.7188601872883738
+        ]
+      },
+      "junk+opaque+encode": {
+        "auc": 0.9955445875857453,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9980275868266163,
+            "f1": 0.8939508211283367,
+            "f1_test_optimal": 0.9155085572166008,
+            "recall": 0.9703703703703703
+          },
+          "crc8_arith": {
+            "auc": 0.9918598601647063,
+            "f1": 0.8443212496203264,
+            "f1_test_optimal": 0.8550177697735668,
+            "recall": 0.9296636085626911
+          },
+          "mulmod_peasant": {
+            "auc": 0.9978333850476634,
+            "f1": 0.9424835072786006,
+            "f1_test_optimal": 0.9466513924418224,
+            "recall": 0.9849726775956285
+          }
+        },
+        "prevalence": 0.06785009861932939,
+        "thresholds": [
+          0.6763463776006594,
+          0.8211537130797902,
+          0.7954482436180115
+        ]
+      },
+      "junk+opaque+flatten": {
+        "auc": 0.9969953914954349,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9999816965857092,
+            "f1": 0.9884732315596092,
+            "f1_test_optimal": 0.9966996699669967,
+            "recall": 1.0
+          },
+          "crc8_arith": {
+            "auc": 0.9927004532184677,
+            "f1": 0.33541357673159045,
+            "f1_test_optimal": 0.7691631462479855,
+            "recall": 0.23697916666666666
+          },
+          "mulmod_peasant": {
+            "auc": 0.9999614154148725,
+            "f1": 0.9808206920079066,
+            "f1_test_optimal": 0.984249042581428,
+            "recall": 0.9908675799086758
+          }
+        },
+        "prevalence": 0.021679046467438245,
+        "thresholds": [
+          0.8287417262792587,
+          0.9297708359456831,
+          0.9018595278263092
+        ]
+      },
+      "junk+opaque+flatten+encode": {
+        "auc": 0.9988583967475049,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9989450132942902,
+            "f1": 0.8862910257346513,
+            "f1_test_optimal": 0.9080880323220156,
+            "recall": 0.9272030651340996
+          },
+          "crc8_arith": {
+            "auc": 0.9980348744120885,
+            "f1": 0.8809431366058504,
+            "f1_test_optimal": 0.8905552941056607,
+            "recall": 0.9053030303030303
+          },
+          "mulmod_peasant": {
+            "auc": 0.9997279242175484,
+            "f1": 0.9551788156195502,
+            "f1_test_optimal": 0.9616010068389086,
+            "recall": 0.9552845528455284
+          }
+        },
+        "prevalence": 0.029018760966392224,
+        "thresholds": [
+          0.8941226333793667,
+          0.8953772143971536,
+          0.8230815902352333
+        ]
+      },
+      "junk+permute": {
+        "auc": 0.9362406582819052,
+        "per_program": {
+          "bit_reverse8": {
+            "auc": 0.9388547008547009,
+            "f1": 0.8076327083677451,
+            "f1_test_optimal": 0.8188090372625476,
+            "recall": 0.91
+          },
+          "crc8_arith": {
+            "auc": 0.9142708333333333,
+            "f1": 0.7667424185872255,
+            "f1_test_optimal": 0.7840163934426229,
+            "recall": 0.8828125
+          },
+          "mulmod_peasant": {
+            "auc": 0.9529421900577238,
+            "f1": 0.8198853512926588,
+            "f1_test_optimal": 0.8340028213985583,
+            "recall": 0.8926940639269406
+          }
+        },
+        "prevalence": 0.32982917214191854,
+        "thresholds": [
+          0.5128539642747981,
+          0.3051547127314004,
+          0.25114091770309543
+        ]
+      }
+    }
+  }
+}

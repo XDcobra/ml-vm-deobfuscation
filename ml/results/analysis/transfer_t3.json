@@ -1,0 +1,58 @@
+{
+  "task": "t3",
+  "model": "random_forest",
+  "seed": 1,
+  "matrix": {
+    "junk": {
+      "full": 0.26540284360189575,
+      "full@chain": 0.2922636103151863,
+      "full_extended": 0.21990950226244343,
+      "junk": 0.9901380670611439,
+      "junk+bogus": 0.45623501199040767,
+      "junk+bogus+noise": 0.4912856264096781,
+      "junk+encode": 0.44076655052264807,
+      "junk+flatten": 0.8892825509300266,
+      "junk+flatten+encode": 0.420265780730897,
+      "junk+noise": 0.7942196531791907,
+      "junk+opaque": 0.6675392670157068,
+      "junk+opaque+encode": 0.2868447082096934,
+      "junk+opaque+flatten": 0.5930232558139535,
+      "junk+opaque+flatten+encode": 0.26540284360189575,
+      "junk+permute": 0.9901380670611439
+    },
+    "full": {
+      "full": 0.8090371167294245,
+      "full@chain": 0.7987220447284346,
+      "full_extended": 0.6224066390041494,
+      "junk": 0.7323232323232324,
+      "junk+bogus": 0.23650739085596426,
+      "junk+bogus+noise": 0.16955104088286932,
+      "junk+encode": 0.4659188955996549,
+      "junk+flatten": 0.8939890710382513,
+      "junk+flatten+encode": 0.6342557965594615,
+      "junk+noise": 0.44272445820433437,
+      "junk+opaque": 0.648721399730821,
+      "junk+opaque+encode": 0.422971741112124,
+      "junk+opaque+flatten": 0.9582504970178927,
+      "junk+opaque+flatten+encode": 0.8090371167294245,
+      "junk+permute": 0.7323232323232324
+    },
+    "full_extended": {
+      "full": 0.7260471834376505,
+      "full@chain": 0.7244849065644465,
+      "full_extended": 0.7975155279503106,
+      "junk": 0.5493910690121786,
+      "junk+bogus": 0.3093385214007782,
+      "junk+bogus+noise": 0.42013222435487313,
+      "junk+encode": 0.4236706689536878,
+      "junk+flatten": 0.7591240875912408,
+      "junk+flatten+encode": 0.6044880785413744,
+      "junk+noise": 0.5754908598510494,
+      "junk+opaque": 0.581913499344692,
+      "junk+opaque+encode": 0.42943722943722945,
+      "junk+opaque+flatten": 0.7851373182552503,
+      "junk+opaque+flatten+encode": 0.7260471834376505,
+      "junk+permute": 0.5493910690121786
+    }
+  }
+}

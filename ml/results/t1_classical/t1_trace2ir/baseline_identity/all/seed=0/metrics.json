@@ -1,0 +1,66 @@
+{
+  "config": "all",
+  "headline": 0.0,
+  "headline_name": "edit_similarity",
+  "model": "baseline_identity",
+  "per_program": {
+    "bit_reverse8": 0.0,
+    "crc8_arith": 0.0,
+    "fib_rec": 0.0,
+    "mulmod_peasant": 0.0
+  },
+  "rung": "baseline",
+  "seed": 0,
+  "task": "t1_trace2ir",
+  "test": {
+    "all_windows": {
+      "bleu": 0.0,
+      "edit_distance": 66.25989535720538,
+      "edit_similarity": 0.0,
+      "exact_match": 0.0,
+      "n": 51413,
+      "sequence_accuracy": 0.0
+    },
+    "bleu": 0.0,
+    "buckets": {
+      "0-0": {
+        "edit_similarity": 0.0,
+        "exact_match": 0.0,
+        "n": 10761
+      },
+      "1-16": {
+        "edit_similarity": 0.0,
+        "exact_match": 0.0,
+        "n": 32485
+      },
+      "17-32": {
+        "edit_similarity": 0.0,
+        "exact_match": 0.0,
+        "n": 3436
+      },
+      "33-48": {
+        "edit_similarity": 0.0,
+        "exact_match": 0.0,
+        "n": 1756
+      },
+      "49-64": {
+        "edit_similarity": 0.0,
+        "exact_match": 0.0,
+        "n": 2975
+      }
+    },
+    "edit_distance": 66.85811276197973,
+    "edit_similarity": 0.0,
+    "empty_target_correct": 0.0,
+    "empty_target_share": 0.20930503958142888,
+    "exact_match": 0.0,
+    "n": 40652,
+    "per_program": {
+      "bit_reverse8": 0.0,
+      "crc8_arith": 0.0,
+      "fib_rec": 0.0,
+      "mulmod_peasant": 0.0
+    },
+    "sequence_accuracy": 0.0
+  }
+}

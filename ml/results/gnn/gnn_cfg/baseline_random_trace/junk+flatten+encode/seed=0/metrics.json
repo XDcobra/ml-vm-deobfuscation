@@ -1,0 +1,94 @@
+{
+  "cfg_source": "trace",
+  "class_names": [
+    "body",
+    "dispatcher",
+    "noise"
+  ],
+  "config": "junk+flatten+encode",
+  "headline": 0.361903765312638,
+  "headline_name": "instruction_macro_f1",
+  "model": "baseline_random_trace",
+  "n_train_graphs": 800,
+  "per_program": {
+    "bit_reverse8": 0.29213805072119714,
+    "crc8_arith": 0.38940335268119286,
+    "fib_rec": 0.3958436417615042,
+    "mulmod_peasant": 0.3412941323281598
+  },
+  "regime": "generalist",
+  "rung": "baseline",
+  "seed": 0,
+  "task": "gnn_cfg",
+  "test": {
+    "confusion_matrix": [
+      [
+        44,
+        58,
+        53
+      ],
+      [
+        132,
+        140,
+        115
+      ],
+      [
+        26,
+        27,
+        26
+      ]
+    ],
+    "graph_accuracy": 0.0,
+    "instruction": {
+      "accuracy": 0.31811926605504587,
+      "confusion_matrix": [
+        [
+          1013,
+          1052,
+          1056
+        ],
+        [
+          438,
+          374,
+          427
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "f1": 0.361903765312638,
+      "labels": [
+        0,
+        1,
+        2
+      ],
+      "macro_f1": 0.361903765312638,
+      "n": 4360,
+      "n_instructions": 4360,
+      "precision": 0.48020565204825616,
+      "recall": 0.31321589616953444,
+      "unassigned_share": 0.0,
+      "weighted_f1": 0.39696609142573286,
+      "weighted_precision": 0.5742769741178758,
+      "weighted_recall": 0.31811926605504587
+    },
+    "labels": [
+      0,
+      1,
+      2
+    ],
+    "macro_f1": 0.2981637099284158,
+    "n_graphs": 20,
+    "n_nodes": 621,
+    "node_accuracy": 0.33816425120772947,
+    "node_macro_f1": 0.2981637099284158,
+    "per_program": {
+      "bit_reverse8": 0.29213805072119714,
+      "crc8_arith": 0.38940335268119286,
+      "fib_rec": 0.3958436417615042,
+      "mulmod_peasant": 0.3412941323281598
+    }
+  }
+}

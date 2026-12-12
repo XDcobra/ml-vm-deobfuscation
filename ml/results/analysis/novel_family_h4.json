@@ -1,0 +1,232 @@
+{
+  "dataset_hash": "c9329f5ee282fafca91c2e50158770bbe73fe72c20e6e68cac0aca87d7ad40d0",
+  "h4": {
+    "L0:varying": {
+      "junk+opaque": {
+        "branch": {
+          "f1": 0.0,
+          "fn": 743,
+          "fp": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "branch_deflat": {
+          "f1": 0.0,
+          "fn": 743,
+          "fp": 15,
+          "precision": 0.0,
+          "recall": 0.0,
+          "tp": 0
+        },
+        "candidate_sites_by_role": {
+          "original": 55
+        },
+        "flagged_sites_by_role": {
+          "opaque": 0,
+          "original": 15
+        },
+        "original_branch_sites": 55,
+        "original_constant_share": 0.2727272727272727,
+        "rule": "varying"
+      },
+      "junk+opaque@only3": {
+        "branch": {
+          "f1": 0.9897610921501706,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9797297297297297,
+          "recall": 1.0,
+          "tp": 725
+        },
+        "branch_deflat": {
+          "f1": 0.9897610921501706,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9797297297297297,
+          "recall": 1.0,
+          "tp": 725
+        },
+        "candidate_sites_by_role": {
+          "opaque": 725,
+          "original": 55
+        },
+        "flagged_sites_by_role": {
+          "opaque": 725,
+          "original": 15
+        },
+        "original_branch_sites": 55,
+        "original_constant_share": 0.2727272727272727,
+        "rule": "varying"
+      }
+    },
+    "L0:varying+forward": {
+      "junk+opaque": {
+        "branch": {
+          "f1": 0.9900066622251832,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9802110817941952,
+          "recall": 1.0,
+          "tp": 743
+        },
+        "branch_deflat": {
+          "f1": 0.9900066622251832,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9802110817941952,
+          "recall": 1.0,
+          "tp": 743
+        },
+        "candidate_sites_by_role": {
+          "opaque": 743,
+          "original": 55
+        },
+        "flagged_sites_by_role": {
+          "opaque": 743,
+          "original": 15
+        },
+        "original_branch_sites": 55,
+        "original_constant_share": 0.2727272727272727,
+        "rule": "varying+forward"
+      },
+      "junk+opaque@only3": {
+        "branch": {
+          "f1": 0.9897610921501706,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9797297297297297,
+          "recall": 1.0,
+          "tp": 725
+        },
+        "branch_deflat": {
+          "f1": 0.9897610921501706,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9797297297297297,
+          "recall": 1.0,
+          "tp": 725
+        },
+        "candidate_sites_by_role": {
+          "opaque": 725,
+          "original": 55
+        },
+        "flagged_sites_by_role": {
+          "opaque": 725,
+          "original": 15
+        },
+        "original_branch_sites": 55,
+        "original_constant_share": 0.2727272727272727,
+        "rule": "varying+forward"
+      }
+    },
+    "L2:pops": {
+      "junk+opaque": {
+        "branch": {
+          "f1": 0.9900066622251832,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9802110817941952,
+          "recall": 1.0,
+          "tp": 743
+        },
+        "branch_deflat": {
+          "f1": 0.9900066622251832,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9802110817941952,
+          "recall": 1.0,
+          "tp": 743
+        },
+        "candidate_sites_by_role": {
+          "opaque": 743,
+          "original": 55
+        },
+        "flagged_sites_by_role": {
+          "opaque": 743,
+          "original": 15
+        },
+        "flagged_sites_is_noise_precision": 0.9920413847990449,
+        "opaque_sites": {
+          "f1": 0.9492670490758445,
+          "fn": 704,
+          "fp": 92,
+          "precision": 0.9877967900252023,
+          "recall": 0.9136302294197031,
+          "tp": 7447
+        },
+        "opaque_sites_deflat": {
+          "f1": 0.9492670490758445,
+          "fn": 704,
+          "fp": 92,
+          "precision": 0.9877967900252023,
+          "recall": 0.9136302294197031,
+          "tp": 7447
+        },
+        "opaque_sites_fn_by_op": {
+          "VM_IDLE": 704
+        },
+        "opaque_sites_fp_by_category": {
+          "junk": 32,
+          "orig": 60
+        },
+        "original_branch_sites": 55,
+        "original_constant_share": 0.2727272727272727,
+        "rule": "pops"
+      },
+      "junk+opaque@only3": {
+        "branch": {
+          "f1": 0.9897610921501706,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9797297297297297,
+          "recall": 1.0,
+          "tp": 725
+        },
+        "branch_deflat": {
+          "f1": 0.9897610921501706,
+          "fn": 0,
+          "fp": 15,
+          "precision": 0.9797297297297297,
+          "recall": 1.0,
+          "tp": 725
+        },
+        "candidate_sites_by_role": {
+          "opaque": 725,
+          "original": 55
+        },
+        "flagged_sites_by_role": {
+          "opaque": 725,
+          "original": 15
+        },
+        "flagged_sites_is_noise_precision": 0.9802306425041186,
+        "opaque_sites": {
+          "f1": 0.8837837837837837,
+          "fn": 682,
+          "fp": 92,
+          "precision": 0.9696869851729819,
+          "recall": 0.8118620689655173,
+          "tp": 2943
+        },
+        "opaque_sites_deflat": {
+          "f1": 0.8837837837837837,
+          "fn": 682,
+          "fp": 92,
+          "precision": 0.9696869851729819,
+          "recall": 0.8118620689655173,
+          "tp": 2943
+        },
+        "opaque_sites_fn_by_op": {
+          "VM_IDLE": 682
+        },
+        "opaque_sites_fp_by_category": {
+          "junk": 32,
+          "orig": 60
+        },
+        "original_branch_sites": 55,
+        "original_constant_share": 0.2727272727272727,
+        "rule": "pops"
+      }
+    }
+  }
+}

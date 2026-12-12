@@ -1,0 +1,27 @@
+{
+  "dataset_config": "junk+permute",
+  "dataset_manifest_sha256": "101f0f001a35a9616486f5c990b555b19182f20391f39fa1e166896a51a0985a",
+  "environment": {
+    "cuda": "12.4",
+    "gpu": "NVIDIA RTX A4000",
+    "numpy": "1.26.4",
+    "platform": "Linux-6.8.0-147-generic-x86_64-with-glibc2.35",
+    "python": "3.11.10",
+    "sklearn": "1.5.2",
+    "torch": "2.5.1+cu124",
+    "torch_geometric": null,
+    "xgboost": "2.1.3"
+  },
+  "git_sha": null,
+  "hparams": {
+    "colsample_bytree": 0.8,
+    "early_stopping_rounds": 50,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "n_estimators": 1000,
+    "subsample": 0.8
+  },
+  "model": "xgboost",
+  "seed": 3,
+  "task": "t2_opcode"
+}

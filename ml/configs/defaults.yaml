@@ -1,0 +1,63 @@
+# Default hyperparameters (docs/05_ml-attacks.md, ADR-017). Values live here, never in code.
+# Selected once on config `full` using the validation programs, then frozen for every config.
+
+classical:
+  logistic_regression: {C: 1.0, max_iter: 2000, class_weight: balanced}
+  random_forest:
+    n_estimators: 300
+    max_depth: null
+    min_samples_leaf: 2
+    max_features: sqrt
+    class_weight: balanced_subsample
+  xgboost:
+    n_estimators: 1000
+    early_stopping_rounds: 50
+    learning_rate: 0.05
+    max_depth: 6
+    subsample: 0.8
+    colsample_bytree: 0.8
+  isolation_forest: {n_estimators: 200}
+
+sequence:
+  d_model: 128
+  dropout: 0.1
+  cnn: {n_blocks: 3, kernels: [3, 5, 7], channels: 128}
+  lstm: {num_layers: 2, hidden: 128, dropout: 0.2}
+  transformer: {num_layers: 4, nhead: 4, dim_feedforward: 512}
+  optimizer: {lr: 3.0e-4, weight_decay: 0.01, grad_clip: 1.0, warmup_steps: 500}
+  batch_size: 64
+  max_epochs: 50
+  patience: 5
+  t2: {context: 8, n_contexts: 32}
+  t3: {window: 128, stride: 64}
+
+seq2seq:
+  transformer: {d_model: 256, nhead: 4, num_encoder_layers: 3, num_decoder_layers: 3, dim_feedforward: 1024, dropout: 0.1}
+  lstm: {embedding: 128, encoder_hidden: 256, decoder_hidden: 512, num_layers: 2, dropout: 0.1}
+  src_window: 64
+  stride: 32
+  max_tgt_len: 160
+  optimizer: {lr: 5.0e-4, weight_decay: 0.01, grad_clip: 1.0, warmup_steps: 2000}
+  label_smoothing: 0.1
+  batch_size: 32
+  max_epochs: 60
+  patience: 6
+
+gnn:
+  hidden: 64
+  num_layers: 3
+  dropout: 0.3
+  gat_heads: 4
+  lr: 1.0e-3
+  weight_decay: 5.0e-4
+  batch_size: 32
+  max_epochs: 200
+  patience: 20
+
+# --smoke overrides (CPU, minutes): applied on top of the sections above by the training scripts.
+smoke:
+  max_epochs: 3
+  patience: 2
+  warmup_steps: 10
+  rf_trees: 50
+  xgb_rounds: 60

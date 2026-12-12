@@ -1,0 +1,26 @@
+{
+  "dataset_config": "flatten+permute",
+  "dataset_manifest_sha256": "1c3b01048496c8b98c3b0d04500be810fcec6d8bd4d74e34e7887541b126e9bb",
+  "environment": {
+    "numpy": "2.5.4",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.12",
+    "sklearn": "1.9.1",
+    "torch": "2.15.0",
+    "torch_geometric": "2.8.1",
+    "xgboost": "3.4.1"
+  },
+  "git_sha": "2e35ca7fdf83d00e2d113284835e3abc30969b7c",
+  "hparams": {
+    "colsample_bytree": 0.8,
+    "early_stopping_rounds": 50,
+    "learning_rate": 0.05,
+    "max_depth": 6,
+    "n_estimators": 1000,
+    "subsample": 0.8
+  },
+  "model": "xgboost_noprobes",
+  "seed": 2,
+  "task": "t2_opcode",
+  "visibility": "L0"
+}

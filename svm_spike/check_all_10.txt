@@ -1,0 +1,8 @@
+collatz plain=ok obf_correct=8/10 failing_seeds: 5 8
+crc8_arith plain=ok obf_correct=8/10 failing_seeds: 5 10
+factorial_rec plain=ok obf_correct=0/10 failing_seeds: 1 2 3 4 5 6 7 8 9 10
+fib_iter plain=ok obf_correct=8/10 failing_seeds: 5 8
+gcd plain=ok obf_correct=8/10 failing_seeds: 6 9
+is_prime plain=ok obf_correct=10/10 failing_seeds:
+reverse_digits plain=FAIL obf_correct=0/10 failing_seeds: 1 2 3 4 5 6 7 8 9 10
+tri_classify plain=ok obf_correct=8/10 failing_seeds: 3 8
