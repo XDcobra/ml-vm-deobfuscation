@@ -793,3 +793,18 @@ same rule the follow-up defence work will use, and the reuse path must not depen
 **Alternatives:** leave the evaluation protocol to the follow-up defence work (risks rules chosen after results, the
 problem E9 had to disclose); a single `eval_defence.sh` entry point now (deferred: first tooling task of
 the follow-up defence work).
+
+### ADR-048 — E12: a long-context LLM as a comparison attacker (refines ADR-010)
+**Date:** 2026-12-16 · **Status:** accepted (user-chosen)
+**Decision:** ADR-010 stays for the method of this project: the attacks are trained models. As a single,
+clearly labelled exception, experiment E12 (`llm_compare/`, `docs/13_llm_comparison.md`) gives an
+untrained long-context LLM (SubQ Savant, up to 4M tokens) the visible fields of execution traces and asks
+it to name the opcode bytes, the inserted code and the function. Its answers are scored only against
+`labels.json` (T2-style per-byte accuracy and macro-F1 on the four test programs, configurations `full`
+and `full_extended`); its stated evidence is never quoted unchecked (the pilot invented evidence once).
+E12 is not part of the report and not compared as a method, only as information on what a generally
+accessible model achieves. It can be removed as a whole by deleting `llm_compare/` and its doc.
+**Rationale:** LLMs are easy to reach for anyone, so a defence has to know how one performs on these
+traces; a multi-million-token context lets one request hold several complete traces.
+**Alternatives:** keep ADR-010 strict (no measurement of the most accessible attacker); add the LLM as a
+method of the study (results not reproducible bit for bit, model not under our control).

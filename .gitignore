@@ -52,3 +52,7 @@ report/*.pdf
 /dataset_t2pass/
 ml/results/analysis/functional_shards/
 cloud_labelfix/
+
+# E12 generated traces
+/llm_compare/results/*/traces.txt
+!/llm_compare/results/*/savant.log

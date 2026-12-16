@@ -1,0 +1,253 @@
+{
+  "program": "mulmod_peasant",
+  "config": "full",
+  "seed": 1,
+  "trace_sha256": "faccb80dde0af21f64ce75df0f975db668221abeae54ad22dab1cc388cedb741",
+  "prompt_sha256": "8d241595645048bdebae94865f2ee3742a2bec48fa42361a68e9f83ab6490bee",
+  "accuracy": 0.75,
+  "macro_f1": 0.71875,
+  "total": 24,
+  "correct": 18,
+  "unknown": 4,
+  "wrong_bytes": [
+    {
+      "byte": 23,
+      "true_op": "VM_TGT",
+      "predicted_op": "VM_TEQ",
+      "confidence": "medium"
+    },
+    {
+      "byte": 65,
+      "true_op": "VM_TLT",
+      "predicted_op": "VM_TEQ",
+      "confidence": "medium"
+    },
+    {
+      "byte": 132,
+      "true_op": "VM_IDLE",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    },
+    {
+      "byte": 150,
+      "true_op": "VM_TNE",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    },
+    {
+      "byte": 163,
+      "true_op": "VM_IDLE",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    },
+    {
+      "byte": 211,
+      "true_op": "VM_TEQ",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    }
+  ],
+  "opcode_rows": [
+    {
+      "byte": 23,
+      "true_op": "VM_TGT",
+      "predicted_op": "VM_TEQ",
+      "confidence": "medium"
+    },
+    {
+      "byte": 24,
+      "true_op": "VM_STL",
+      "predicted_op": "VM_STL",
+      "confidence": "high"
+    },
+    {
+      "byte": 36,
+      "true_op": "VM_BRF",
+      "predicted_op": "VM_BRF",
+      "confidence": "high"
+    },
+    {
+      "byte": 50,
+      "true_op": "VM_IDLE",
+      "predicted_op": "VM_IDLE",
+      "confidence": "low"
+    },
+    {
+      "byte": 65,
+      "true_op": "VM_TLT",
+      "predicted_op": "VM_TEQ",
+      "confidence": "medium"
+    },
+    {
+      "byte": 79,
+      "true_op": "VM_QUOI",
+      "predicted_op": "VM_QUOI",
+      "confidence": "medium"
+    },
+    {
+      "byte": 114,
+      "true_op": "VM_DIFI",
+      "predicted_op": "VM_DIFI",
+      "confidence": "high"
+    },
+    {
+      "byte": 124,
+      "true_op": "VM_GOTO",
+      "predicted_op": "VM_GOTO",
+      "confidence": "high"
+    },
+    {
+      "byte": 126,
+      "true_op": "VM_PRDI",
+      "predicted_op": "VM_PRDI",
+      "confidence": "high"
+    },
+    {
+      "byte": 127,
+      "true_op": "VM_GOTO",
+      "predicted_op": "VM_GOTO",
+      "confidence": "high"
+    },
+    {
+      "byte": 132,
+      "true_op": "VM_IDLE",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    },
+    {
+      "byte": 149,
+      "true_op": "VM_SUMI",
+      "predicted_op": "VM_SUMI",
+      "confidence": "high"
+    },
+    {
+      "byte": 150,
+      "true_op": "VM_TNE",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    },
+    {
+      "byte": 153,
+      "true_op": "VM_LDL",
+      "predicted_op": "VM_LDL",
+      "confidence": "high"
+    },
+    {
+      "byte": 160,
+      "true_op": "VM_BACK",
+      "predicted_op": "VM_BACK",
+      "confidence": "low"
+    },
+    {
+      "byte": 163,
+      "true_op": "VM_IDLE",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    },
+    {
+      "byte": 165,
+      "true_op": "VM_BRF",
+      "predicted_op": "VM_BRF",
+      "confidence": "medium"
+    },
+    {
+      "byte": 181,
+      "true_op": "VM_GOTO",
+      "predicted_op": "VM_GOTO",
+      "confidence": "medium"
+    },
+    {
+      "byte": 188,
+      "true_op": "VM_SUMI",
+      "predicted_op": "VM_SUMI",
+      "confidence": "medium"
+    },
+    {
+      "byte": 192,
+      "true_op": "VM_IMM",
+      "predicted_op": "VM_IMM",
+      "confidence": "high"
+    },
+    {
+      "byte": 211,
+      "true_op": "VM_TEQ",
+      "predicted_op": "UNKNOWN",
+      "confidence": "low"
+    },
+    {
+      "byte": 236,
+      "true_op": "VM_IMM",
+      "predicted_op": "VM_IMM",
+      "confidence": "medium"
+    },
+    {
+      "byte": 241,
+      "true_op": "VM_LDL",
+      "predicted_op": "VM_LDL",
+      "confidence": "medium"
+    },
+    {
+      "byte": 248,
+      "true_op": "VM_REMI",
+      "predicted_op": "VM_REMI",
+      "confidence": "high"
+    }
+  ],
+  "confidence": {
+    "high": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0
+    },
+    "medium": {
+      "correct": 6,
+      "total": 8,
+      "accuracy": 0.75
+    },
+    "low": {
+      "correct": 2,
+      "total": 6,
+      "accuracy": 0.3333333333333333
+    }
+  },
+  "invalid_entries": 0,
+  "invalid_ops": 0,
+  "invalid_confidence": 0,
+  "opcode_coverage": {
+    "packed": 24,
+    "full": 24,
+    "missing_bytes": []
+  },
+  "inserted_ips": {
+    "executed": 1649,
+    "predicted": 0,
+    "ignored_unexecuted": 0,
+    "predicted_by_origin": {},
+    "dummy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "prevalence": 0.029108550636749546,
+      "actual": 48,
+      "true_positive": 0,
+      "all_sites_baseline": {
+        "precision": 0.029108550636749546,
+        "recall": 1.0,
+        "f1": 0.05657041838538598
+      }
+    },
+    "non_orig": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "prevalence": 0.9733171619163129,
+      "actual": 1605,
+      "true_positive": 0,
+      "all_sites_baseline": {
+        "precision": 0.9733171619163129,
+        "recall": 1.0,
+        "f1": 0.986478180700676
+      }
+    }
+  }
+}

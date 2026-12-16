@@ -1,0 +1,181 @@
+{
+  "program": "mulmod_peasant",
+  "config": "full",
+  "seed": 1,
+  "inputs_used": [
+    0,
+    9,
+    1,
+    8,
+    4,
+    11,
+    2,
+    10,
+    5,
+    3,
+    6,
+    7
+  ],
+  "runs_total": 12,
+  "runs": [
+    {
+      "input": 0,
+      "events_used": 1407,
+      "events_total": 1407,
+      "steps_used": 1405,
+      "steps_total": 1405,
+      "truncated": false
+    },
+    {
+      "input": 9,
+      "events_used": 1407,
+      "events_total": 1407,
+      "steps_used": 1405,
+      "steps_total": 1405,
+      "truncated": false
+    },
+    {
+      "input": 1,
+      "events_used": 3305,
+      "events_total": 3305,
+      "steps_used": 3303,
+      "steps_total": 3303,
+      "truncated": false
+    },
+    {
+      "input": 8,
+      "events_used": 3305,
+      "events_total": 3305,
+      "steps_used": 3303,
+      "steps_total": 3303,
+      "truncated": false
+    },
+    {
+      "input": 4,
+      "events_used": 5203,
+      "events_total": 5203,
+      "steps_used": 5201,
+      "steps_total": 5201,
+      "truncated": false
+    },
+    {
+      "input": 11,
+      "events_used": 5203,
+      "events_total": 5203,
+      "steps_used": 5201,
+      "steps_total": 5201,
+      "truncated": false
+    },
+    {
+      "input": 2,
+      "events_used": 6481,
+      "events_total": 6481,
+      "steps_used": 6479,
+      "steps_total": 6479,
+      "truncated": false
+    },
+    {
+      "input": 10,
+      "events_used": 6791,
+      "events_total": 6791,
+      "steps_used": 6789,
+      "steps_total": 6789,
+      "truncated": false
+    },
+    {
+      "input": 5,
+      "events_used": 6791,
+      "events_total": 6791,
+      "steps_used": 6789,
+      "steps_total": 6789,
+      "truncated": false
+    },
+    {
+      "input": 3,
+      "events_used": 7101,
+      "events_total": 7101,
+      "steps_used": 7099,
+      "steps_total": 7099,
+      "truncated": false
+    },
+    {
+      "input": 6,
+      "events_used": 13453,
+      "events_total": 13453,
+      "steps_used": 13451,
+      "steps_total": 13451,
+      "truncated": false
+    },
+    {
+      "input": 7,
+      "events_used": 17559,
+      "events_total": 17559,
+      "steps_used": 17557,
+      "steps_total": 17557,
+      "truncated": false
+    }
+  ],
+  "steps_used": 77982,
+  "steps_total_selected": 77982,
+  "steps_total_all": 77982,
+  "coverage_selected": 1.0,
+  "coverage_all": 1.0,
+  "truncated": false,
+  "bytes": 4482247,
+  "estimated_tokens": 2891773,
+  "budget_tokens": 3400000,
+  "bytes_per_token": 1.55,
+  "opcode_bytes": [
+    23,
+    24,
+    36,
+    50,
+    65,
+    79,
+    114,
+    124,
+    126,
+    127,
+    132,
+    149,
+    150,
+    153,
+    160,
+    163,
+    165,
+    181,
+    188,
+    192,
+    211,
+    236,
+    241,
+    248
+  ],
+  "opcode_bytes_all": [
+    23,
+    24,
+    36,
+    50,
+    65,
+    79,
+    114,
+    124,
+    126,
+    127,
+    132,
+    149,
+    150,
+    153,
+    160,
+    163,
+    165,
+    181,
+    188,
+    192,
+    211,
+    236,
+    241,
+    248
+  ],
+  "sha256": "faccb80dde0af21f64ce75df0f975db668221abeae54ad22dab1cc388cedb741"
+}

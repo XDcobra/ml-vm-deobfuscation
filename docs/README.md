@@ -25,6 +25,7 @@ gates, and risk notes. `09_decisions.md` is the append-only decision log.
 | [11_defender_oriented_experiments.md](11_defender_oriented_experiments.md) | Defender-oriented attacker experiments E1–E11: plan and results (ADR-035–046) | — |
 | [11_e6_native_stack.md](11_e6_native_stack.md) | E6 detail: native recovery of the VM stack from the stripped binary | — |
 | [12_second_vm_feasibility.md](12_second_vm_feasibility.md) | Feasibility of SVM as a second VM (cross-VM control for future defence work); prototypes in `svm_spike/` | — |
+| [13_llm_comparison.md](13_llm_comparison.md) | E12: an untrained long-context LLM (SubQ Savant) as a comparison attacker (ADR-048); tooling in `llm_compare/` | — |
 
 **Note:** Phase 0 (scaffolding: `git init`, module skeletons, linting) is documented only in the roadmap
 (`08_roadmap.md`), not in its own file. Phase 7 (optional SVM cross-VM control experiment) is likewise

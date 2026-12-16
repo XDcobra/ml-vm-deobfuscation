@@ -1,0 +1,249 @@
+{
+  "program": "bit_reverse8",
+  "config": "full_extended",
+  "seed": 1,
+  "trace_sha256": "9d894a09270fc644fff324bfad9284b797ac2a7ad6aca167b1aa1440de7f39b6",
+  "prompt_sha256": "bd6e26adc8908beecdcbc72121081410c711e80990045c6eee0121ea67182659",
+  "accuracy": 0.9259259259259259,
+  "macro_f1": 0.8952380952380952,
+  "total": 27,
+  "correct": 25,
+  "unknown": 0,
+  "wrong_bytes": [
+    {
+      "byte": 68,
+      "true_op": "VM_NEGI",
+      "predicted_op": "VM_DIFI",
+      "confidence": "low"
+    },
+    {
+      "byte": 197,
+      "true_op": "VM_LDL",
+      "predicted_op": "VM_IMM",
+      "confidence": "low"
+    }
+  ],
+  "opcode_rows": [
+    {
+      "byte": 22,
+      "true_op": "VM_TLT",
+      "predicted_op": "VM_TLT",
+      "confidence": "high"
+    },
+    {
+      "byte": 37,
+      "true_op": "VM_PRDI",
+      "predicted_op": "VM_PRDI",
+      "confidence": "high"
+    },
+    {
+      "byte": 49,
+      "true_op": "VM_REMI",
+      "predicted_op": "VM_REMI",
+      "confidence": "medium"
+    },
+    {
+      "byte": 53,
+      "true_op": "VM_SUMI",
+      "predicted_op": "VM_SUMI",
+      "confidence": "medium"
+    },
+    {
+      "byte": 68,
+      "true_op": "VM_NEGI",
+      "predicted_op": "VM_DIFI",
+      "confidence": "low"
+    },
+    {
+      "byte": 88,
+      "true_op": "VM_TEQ",
+      "predicted_op": "VM_TEQ",
+      "confidence": "medium"
+    },
+    {
+      "byte": 93,
+      "true_op": "VM_BACK",
+      "predicted_op": "VM_BACK",
+      "confidence": "medium"
+    },
+    {
+      "byte": 139,
+      "true_op": "VM_BRF",
+      "predicted_op": "VM_BRF",
+      "confidence": "high"
+    },
+    {
+      "byte": 167,
+      "true_op": "VM_LDL",
+      "predicted_op": "VM_LDL",
+      "confidence": "high"
+    },
+    {
+      "byte": 171,
+      "true_op": "VM_GOTO",
+      "predicted_op": "VM_GOTO",
+      "confidence": "high"
+    },
+    {
+      "byte": 174,
+      "true_op": "VM_GOTO",
+      "predicted_op": "VM_GOTO",
+      "confidence": "high"
+    },
+    {
+      "byte": 178,
+      "true_op": "VM_IMM",
+      "predicted_op": "VM_IMM",
+      "confidence": "medium"
+    },
+    {
+      "byte": 179,
+      "true_op": "VM_SUMI",
+      "predicted_op": "VM_SUMI",
+      "confidence": "high"
+    },
+    {
+      "byte": 197,
+      "true_op": "VM_LDL",
+      "predicted_op": "VM_IMM",
+      "confidence": "low"
+    },
+    {
+      "byte": 207,
+      "true_op": "VM_SUMI",
+      "predicted_op": "VM_SUMI",
+      "confidence": "high"
+    },
+    {
+      "byte": 210,
+      "true_op": "VM_QUOI",
+      "predicted_op": "VM_QUOI",
+      "confidence": "low"
+    },
+    {
+      "byte": 214,
+      "true_op": "VM_IDLE",
+      "predicted_op": "VM_IDLE",
+      "confidence": "medium"
+    },
+    {
+      "byte": 220,
+      "true_op": "VM_STL",
+      "predicted_op": "VM_STL",
+      "confidence": "high"
+    },
+    {
+      "byte": 225,
+      "true_op": "VM_LDL",
+      "predicted_op": "VM_LDL",
+      "confidence": "medium"
+    },
+    {
+      "byte": 231,
+      "true_op": "VM_GOTO",
+      "predicted_op": "VM_GOTO",
+      "confidence": "medium"
+    },
+    {
+      "byte": 233,
+      "true_op": "VM_DIFI",
+      "predicted_op": "VM_DIFI",
+      "confidence": "low"
+    },
+    {
+      "byte": 236,
+      "true_op": "VM_BRF",
+      "predicted_op": "VM_BRF",
+      "confidence": "medium"
+    },
+    {
+      "byte": 237,
+      "true_op": "VM_IMM",
+      "predicted_op": "VM_IMM",
+      "confidence": "medium"
+    },
+    {
+      "byte": 240,
+      "true_op": "VM_TNE",
+      "predicted_op": "VM_TNE",
+      "confidence": "medium"
+    },
+    {
+      "byte": 249,
+      "true_op": "VM_IMM",
+      "predicted_op": "VM_IMM",
+      "confidence": "high"
+    },
+    {
+      "byte": 251,
+      "true_op": "VM_BRF",
+      "predicted_op": "VM_BRF",
+      "confidence": "medium"
+    },
+    {
+      "byte": 254,
+      "true_op": "VM_IDLE",
+      "predicted_op": "VM_IDLE",
+      "confidence": "medium"
+    }
+  ],
+  "confidence": {
+    "high": {
+      "correct": 10,
+      "total": 10,
+      "accuracy": 1.0
+    },
+    "medium": {
+      "correct": 13,
+      "total": 13,
+      "accuracy": 1.0
+    },
+    "low": {
+      "correct": 2,
+      "total": 4,
+      "accuracy": 0.5
+    }
+  },
+  "invalid_entries": 0,
+  "invalid_ops": 0,
+  "invalid_confidence": 0,
+  "opcode_coverage": {
+    "packed": 27,
+    "full": 27,
+    "missing_bytes": []
+  },
+  "inserted_ips": {
+    "executed": 1865,
+    "predicted": 11,
+    "ignored_unexecuted": 0,
+    "predicted_by_origin": {
+      "flatten": 11
+    },
+    "dummy": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "prevalence": 0.03163538873994638,
+      "actual": 59,
+      "true_positive": 0,
+      "all_sites_baseline": {
+        "precision": 0.03163538873994638,
+        "recall": 1.0,
+        "f1": 0.061330561330561334
+      }
+    },
+    "non_orig": {
+      "precision": 1.0,
+      "recall": 0.006001091107474086,
+      "f1": 0.01193058568329718,
+      "prevalence": 0.9828418230563003,
+      "actual": 1833,
+      "true_positive": 11,
+      "all_sites_baseline": {
+        "precision": 0.9828418230563003,
+        "recall": 1.0,
+        "f1": 0.9913466738777718
+      }
+    }
+  }
+}

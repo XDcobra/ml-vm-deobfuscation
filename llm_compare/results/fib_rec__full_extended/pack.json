@@ -1,0 +1,157 @@
+{
+  "program": "fib_rec",
+  "config": "full_extended",
+  "seed": 1,
+  "inputs_used": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "runs_total": 12,
+  "runs": [
+    {
+      "input": 0,
+      "events_used": 330,
+      "events_total": 330,
+      "steps_used": 328,
+      "steps_total": 328,
+      "truncated": false
+    },
+    {
+      "input": 1,
+      "events_used": 330,
+      "events_total": 330,
+      "steps_used": 328,
+      "steps_total": 328,
+      "truncated": false
+    },
+    {
+      "input": 2,
+      "events_used": 1211,
+      "events_total": 1211,
+      "steps_used": 1205,
+      "steps_total": 1205,
+      "truncated": false
+    },
+    {
+      "input": 3,
+      "events_used": 2092,
+      "events_total": 2092,
+      "steps_used": 2082,
+      "steps_total": 2082,
+      "truncated": false
+    },
+    {
+      "input": 4,
+      "events_used": 3854,
+      "events_total": 3854,
+      "steps_used": 3836,
+      "steps_total": 3836,
+      "truncated": false
+    },
+    {
+      "input": 5,
+      "events_used": 6497,
+      "events_total": 6497,
+      "steps_used": 6467,
+      "steps_total": 6467,
+      "truncated": false
+    },
+    {
+      "input": 6,
+      "events_used": 10902,
+      "events_total": 10902,
+      "steps_used": 10852,
+      "steps_total": 10852,
+      "truncated": false
+    },
+    {
+      "input": 7,
+      "events_used": 17950,
+      "events_total": 17950,
+      "steps_used": 17868,
+      "steps_total": 17868,
+      "truncated": false
+    },
+    {
+      "input": 8,
+      "events_used": 29403,
+      "events_total": 29403,
+      "steps_used": 29269,
+      "steps_total": 29269,
+      "truncated": false
+    },
+    {
+      "input": 9,
+      "events_used": 42084,
+      "events_total": 47904,
+      "steps_used": 41895,
+      "steps_total": 47686,
+      "truncated": true
+    }
+  ],
+  "steps_used": 114130,
+  "steps_total_selected": 119921,
+  "steps_total_all": 323164,
+  "coverage_selected": 0.9517098756681482,
+  "coverage_all": 0.3531643376118627,
+  "truncated": true,
+  "bytes": 5269975,
+  "estimated_tokens": 3399984,
+  "budget_tokens": 3400000,
+  "bytes_per_token": 1.55,
+  "opcode_bytes": [
+    36,
+    39,
+    45,
+    49,
+    54,
+    101,
+    145,
+    149,
+    171,
+    173,
+    181,
+    184,
+    185,
+    187,
+    198,
+    200,
+    208,
+    211,
+    214,
+    238,
+    248
+  ],
+  "opcode_bytes_all": [
+    36,
+    39,
+    45,
+    49,
+    54,
+    101,
+    145,
+    149,
+    171,
+    173,
+    181,
+    184,
+    185,
+    187,
+    198,
+    200,
+    208,
+    211,
+    214,
+    238,
+    248
+  ],
+  "sha256": "0b97446699fb75696c6dadc0c6f9f34f809cdfd473749fab4809d74c957b214e"
+}

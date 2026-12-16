@@ -1,0 +1,24 @@
+{
+  "sha256": {
+    "traces.txt": "a8de07dfb83cae435baa0938d668577338c0dcabaf573eaee33b42d15acd7bed",
+    "prompt.md": "8d241595645048bdebae94865f2ee3742a2bec48fa42361a68e9f83ab6490bee"
+  },
+  "savant_args": [
+    "savant.py",
+    "--prompt",
+    "$E12_STAGE/ba8de07dfb83c/prompt.md",
+    "--context",
+    "$E12_STAGE/ba8de07dfb83c/traces.txt",
+    "--out",
+    "$E12_STAGE/ba8de07dfb83c/answer.md",
+    "--effort",
+    "high",
+    "--max-tokens",
+    "128000",
+    "--max-input-tokens",
+    "3500000"
+  ],
+  "started_at": "2026-12-16T02:22:50.576123+00:00",
+  "finished_at": "2026-12-16T02:37:39.788219+00:00",
+  "exit_code": 0
+}
